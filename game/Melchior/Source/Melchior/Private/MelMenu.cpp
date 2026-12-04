@@ -400,6 +400,60 @@ void AMelHUD::DrawMenu()
 		return;
 	}
 
+	if (MenuScreen == 12)
+	{
+		// ---- Regolazione del pad: un preset scrive tutti i valori; cambiarne uno a mano lo fa diventare «personale».
+		DrawText(TEXT("Regolazione del pad"), kText, X0, Top - 46.f * S, F, S * 1.5f);
+		FMelSettings& G = Pr->Settings;
+		struct FPad { const TCHAR* Group; const TCHAR* Label; int32* Int; int32 Min, Max, Step; const TCHAR* Unit; const TCHAR* Names[4]; const TCHAR* Hint; };
+		const FPad Opts[] = {
+			{TEXT("PRESET"), TEXT("Preset"), &G.PadPreset, 0, 3, 1, TEXT(""), {TEXT("dolce"), TEXT("normale"), TEXT("sportivo"), TEXT("personale")}, TEXT("Dolce: per cominciare e per la precisione. Normale: predefinito per il gamepad. Sportivo: i ratei da radiocomando del drone di base.")},
+			{TEXT("SENSIBILITÀ"), TEXT("Imbardata a fondo corsa"), &G.YawMax, 60, 600, 10, TEXT("°/s"), {}, TEXT("Quanto in fretta ruota sull'asse verticale con la levetta tutta di lato.")},
+			{nullptr, TEXT("Rollio e beccheggio a fondo corsa"), &G.RollPitchMax, 120, 900, 30, TEXT("°/s"), {}, TEXT("Vale in acrobatico; nelle modalità stabilizzate la levetta comanda l'inclinazione.")},
+			{nullptr, TEXT("Finezza vicino al centro"), &G.CenterPct, 10, 60, 5, TEXT("% del massimo"), {}, TEXT("Più bassa: piccoli movimenti della levetta danno correzioni più piccole.")},
+			{nullptr, TEXT("Curva dei ratei"), &G.RateExpo, 0, 80, 5, TEXT("%"), {}, TEXT("Più alta: la risposta resta fine più a lungo e cresce verso il fondo corsa.")},
+			{nullptr, TEXT("Inclinazione massima da stabilizzato"), &G.AngleLimit, 20, 60, 5, TEXT("°"), {}, TEXT("Più bassa: il drone è più docile e più lento; più alta: più veloce e più difficile da fermare.")},
+			{TEXT("LEVETTE"), TEXT("Zona morta"), &G.Deadzone, 0, 20, 1, TEXT("%"), {}, TEXT("Alzala se il drone deriva o ruota da solo con le levette al centro.")},
+			{nullptr, TEXT("Curva delle levette (expo)"), &G.Expo, 0, 50, 5, TEXT("%"), {}, TEXT("Più alta: più dolce al centro, più brusca ai bordi. Si somma alla curva dei ratei.")},
+			{nullptr, TEXT("Smorzamento"), &G.Smoothing, 0, 150, 10, TEXT("ms"), {}, TEXT("Addolcisce gli scatti della levetta; troppo alto dà un ritardo che si sente.")},
+			{TEXT("GAS"), TEXT("Curva del gas"), &G.ThrottleExpo, 0, 60, 5, TEXT("%"), {}, TEXT("Più alta: il gas è più fine attorno al punto in cui il drone si sostiene.")},
+		};
+		const int32 N = UE_ARRAY_COUNT(Opts);
+		if (K.Up()) MenuSel = (MenuSel + N - 1) % N;
+		if (K.Down()) MenuSel = (MenuSel + 1) % N;
+		const int32 Dir = K.Right() ? 1 : K.Left() ? -1 : 0;
+		if (Dir != 0)
+		{
+			const FPad& O = Opts[MenuSel];
+			if (MenuSel == 0) G.ApplyPadPreset(FMath::Clamp(G.PadPreset + Dir, 0, 3));
+			else { *O.Int = FMath::Clamp(*O.Int + Dir * O.Step, O.Min, O.Max); G.PadPreset = 3; }
+			Pr->SettingsChanged(false);
+		}
+		float Y = Top;
+		for (int32 i = 0; i < N; ++i)
+		{
+			const FPad& O = Opts[i];
+			if (O.Group) { Y += 8.f * S; DrawText(O.Group, kGold, X0, Y, F, S * 1.05f); Y += 26.f * S; }
+			const bool bSel = i == MenuSel;
+			if (bSel) DrawRect(FLinearColor(1.f, 0.8f, 0.35f, 0.16f), X0 - 14.f, Y - 4.f, W * 0.62f, 30.f * S);
+			DrawText(O.Label, bSel ? kGold : kText, X0 + 18.f * S, Y, F, S * 1.15f);
+			const FString Val = O.Names[0] ? FString(O.Names[FMath::Clamp(*O.Int, 0, 3)]) : FString::Printf(TEXT("%d %s"), *O.Int, O.Unit);
+			DrawText(bSel ? FString::Printf(TEXT("‹  %s  ›"), *Val) : Val, bSel ? kGold : kText, X0 + W * 0.36f, Y, F, S * 1.25f);
+			Y += 27.f * S;
+		}
+		// Che cosa vuol dire in pratica: la velocità d'imbardata a un quarto, a metà e a fondo corsa, con tutte le curve.
+		{
+			const double C = G.YawMax * G.CenterPct / 100.0, E = G.RateExpo / 100.0, Se = G.Expo / 100.0;
+			auto Rate = [&](double X) { const double R = X * (1.0 - Se) + Se * X * X * X; return R * C + (G.YawMax - C) * R * (R * R * R * R * R * E + R * (1.0 - E)); };
+			DrawText(FString::Printf(TEXT("Imbardata con queste regolazioni: %.0f °/s a un quarto di levetta, %.0f °/s a metà, %.0f °/s a fondo corsa."), Rate(0.25), Rate(0.5), Rate(1.0)), kText, X0, Y + 14.f * S, F, S * 1.1f);
+		}
+		if (Opts[MenuSel].Hint[0]) DrawText(Opts[MenuSel].Hint, kDim, X0, Y + 42.f * S, F, S * 1.1f);
+		DrawText(TEXT("Le regolazioni valgono dal prossimo armamento: se il drone è armato, si applicano quando lo disarmi."), kDim, X0, Y + 68.f * S, F, S * 1.1f);
+		Foot(TEXT("su e giù: voce   ·   sinistra e destra: valore   ·   Esc o B: indietro"));
+		if (K.Back()) { OpenMenu(7); MenuSel = 7; }
+		return;
+	}
+
 	if (MenuScreen == 7)
 	{
 		// ---- Impostazioni del profilo: su e giù scelgono la voce, sinistra e destra cambiano il valore.
@@ -414,8 +468,7 @@ void AMelHUD::DrawMenu()
 			{nullptr, TEXT("Volume degli avvisi"), &G.VolCue, nullptr, 0, 150, 5, TEXT("%"), false, {}, TEXT("Toni di armamento, compiti, allarmi.")},
 			{nullptr, TEXT("Ascolto"), nullptr, &G.bRealisticAudio, 0, 1, 1, TEXT(""), false, {TEXT("a bordo"), TEXT("realistico")}, TEXT("Realistico: il drone si sente solo quando è vicino al pilota.")},
 			{TEXT("COMANDI"), TEXT("Modo degli stick"), &G.StickMode, nullptr, 1, 4, 1, TEXT(""), false, {}, TEXT("Modo 2: gas e imbardata a sinistra, beccheggio e rollio a destra. Vale da disarmati.")},
-			{nullptr, TEXT("Zona morta delle levette"), &G.Deadzone, nullptr, 0, 20, 1, TEXT("%"), false, {}, TEXT("")},
-			{nullptr, TEXT("Curva delle levette (expo)"), &G.Expo, nullptr, 0, 50, 5, TEXT("%"), false, {}, TEXT("Più alta: più dolce al centro, più brusca ai bordi.")},
+			{nullptr, TEXT("Regolazione del pad"), nullptr, nullptr, 0, 0, 0, TEXT(""), false, {}, TEXT("Invio o A: sensibilità, curve, zona morta, smorzamento e preset delle levette.")},
 			{TEXT("VIDEO"), TEXT("Campo visivo della telecamera"), &G.Fov, nullptr, 90, 150, 5, TEXT("°"), false, {}, TEXT("")},
 			{nullptr, TEXT("Scossa agli scoppi vicini"), nullptr, &G.bCameraShake, 0, 1, 1, TEXT(""), false, {TEXT("no"), TEXT("sì")}, TEXT("")},
 			{nullptr, TEXT("Grandezza dei testi"), &G.TextScale, nullptr, 100, 150, 10, TEXT("%"), false, {}, TEXT("Menu, avvisi e riquadri. L'OSD del visore resta com'è: è l'immagine che arriva dal drone.")},
@@ -429,12 +482,19 @@ void AMelHUD::DrawMenu()
 		const int32 N = UE_ARRAY_COUNT(Opts);
 		if (K.Up()) MenuSel = (MenuSel + N - 1) % N;
 		if (K.Down()) MenuSel = (MenuSel + 1) % N;
+		// La voce senza valore apre la schermata di regolazione del pad (la grafica in sospeso si applica prima).
+		if (K.Ok() && !Opts[MenuSel].Int && !Opts[MenuSel].Flag)
+		{
+			if (MenuTab == 1) Pr->SettingsChanged(true);
+			OpenMenu(12);
+			return;
+		}
 		const int32 Dir = K.Right() ? 1 : K.Left() ? -1 : 0;
 		if (Dir != 0)
 		{
 			const FOpt& O = Opts[MenuSel];
 			if (O.Flag) *O.Flag = !*O.Flag;
-			else *O.Int = FMath::Clamp(*O.Int + Dir * O.Step, O.Min, O.Max);
+			else if (O.Int) *O.Int = FMath::Clamp(*O.Int + Dir * O.Step, O.Min, O.Max);
 			// Audio, comandi e video valgono subito; la grafica si applica uscendo dalla schermata.
 			Pr->SettingsChanged(false);
 			if (O.bGraphics) MenuTab = 1;
@@ -447,9 +507,9 @@ void AMelHUD::DrawMenu()
 			const bool bSel = i == MenuSel;
 			if (bSel) DrawRect(FLinearColor(1.f, 0.8f, 0.35f, 0.16f), X0 - 14.f, Y - 4.f, W * 0.62f, 30.f * S);
 			DrawText(O.Label, bSel ? kGold : kText, X0 + 18.f * S, Y, F, S * 1.15f);
-			const int32 V = O.Flag ? (*O.Flag ? 1 : 0) : *O.Int;
+			const int32 V = O.Flag ? (*O.Flag ? 1 : 0) : O.Int ? *O.Int : 0;
 			const bool bNamed = O.Names[0] != nullptr;
-			const FString Val = bNamed ? FString(O.Names[FMath::Clamp(V - (O.Flag ? 0 : O.Min), 0, 3)]) : FString::Printf(TEXT("%d %s"), V, O.Unit).TrimEnd();
+			const FString Val = !O.Flag && !O.Int ? FString(TEXT("apri")) : bNamed ? FString(O.Names[FMath::Clamp(V - (O.Flag ? 0 : O.Min), 0, 3)]) : FString::Printf(TEXT("%d %s"), V, O.Unit).TrimEnd();
 			DrawText(bSel ? FString::Printf(TEXT("‹  %s  ›"), *Val) : Val, bSel ? kGold : kText, X0 + W * 0.36f, Y, F, S * 1.25f);
 			Y += 27.f * S;
 		}

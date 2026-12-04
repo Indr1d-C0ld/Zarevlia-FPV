@@ -27,6 +27,28 @@ struct FMelSettings
 	int32 StickMode = 2;           // 1–4
 	int32 Deadzone = 6;            // % (0–20)
 	int32 Expo = 15;               // % (0–50)
+	// Regolazione fine del pad (schermata «Regolazione del pad»). I valori predefiniti sono quelli del preset «normale».
+	int32 PadPreset = 1;           // 0 dolce, 1 normale, 2 sportivo, 3 personale (un valore cambiato a mano)
+	int32 YawMax = 220;            // °/s d'imbardata a fondo corsa (60–600)
+	int32 RollPitchMax = 420;      // °/s di rollio e beccheggio a fondo corsa, in acrobatico (120–900)
+	int32 CenterPct = 25;          // % del massimo che vale vicino al centro (10–60): più bassa, più fine
+	int32 RateExpo = 25;           // % di curva dei ratei (0–80)
+	int32 AngleLimit = 45;         // ° d'inclinazione massima nelle modalità stabilizzate (20–60)
+	int32 ThrottleExpo = 20;       // % di curva del gas attorno al punto di sostentamento (0–60)
+	int32 Smoothing = 30;          // ms di smorzamento delle levette (0–150)
+	// Scrive i valori di un preset del pad (0–2); con 3 lascia tutto com'è.
+	void ApplyPadPreset(int32 P)
+	{
+		PadPreset = FMath::Clamp(P, 0, 3);
+		static const int32 T[3][9] = {
+			// imbardata, rollio/beccheggio, centro, curva ratei, expo levette, zona morta, inclinazione, curva gas, smorzamento
+			{150, 300, 25, 30, 20, 8, 35, 30, 60},
+			{220, 420, 25, 25, 15, 6, 45, 20, 30},
+			{500, 670, 30, 0, 10, 5, 60, 0, 0}};
+		if (PadPreset > 2) return;
+		const int32* V = T[PadPreset];
+		YawMax = V[0]; RollPitchMax = V[1]; CenterPct = V[2]; RateExpo = V[3]; Expo = V[4]; Deadzone = V[5]; AngleLimit = V[6]; ThrottleExpo = V[7]; Smoothing = V[8];
+	}
 	// Video.
 	int32 Fov = 120;               // gradi, telecamera di volo (90–150)
 	bool bCameraShake = true;      // scossa della telecamera agli scoppi vicini

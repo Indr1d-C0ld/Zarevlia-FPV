@@ -233,6 +233,7 @@ private:
 	bool bStArmed = false, bStAir = false, bStDestroyed = false, bStFailsafe = false;
 	FVector StPrev = FVector::ZeroVector, StHome = FVector::ZeroVector;
 	double StTickS = 0.0, StTickDist = 0.0, StMaxSpeed = 0.0, StMah = 0.0, StFiberM = 0.0, StRollDeg = 0.0, StPitchDeg = 0.0, StMaxCurrent = 0.0;
+	double StickSmoothS = 0.03, StickSmooth[4] = {0, 0, 0, 0};   // smorzamento delle levette (s) e stato del filtro
 	bool bStProp = false, bStFiberCut = false, bStFiberLost = false;   // Lost: fibra rotta in volo, il drone non rientra
 	int32 StChannel = -1;
 	FVector PrevVel = FVector::ZeroVector;

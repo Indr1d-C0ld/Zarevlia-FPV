@@ -851,6 +851,13 @@ void AMelDronePawn::ReadInput(double Dt)
 		S.axes[LeftY] = FMath::Clamp(-Axis(EKeys::Gamepad_LeftY) - Key(EKeys::W, EKeys::S), -1.0, 1.0);
 		S.axes[RightX] = FMath::Clamp(Axis(EKeys::Gamepad_RightX) + Key(EKeys::Right, EKeys::Left), -1.0, 1.0);
 		S.axes[RightY] = FMath::Clamp(-Axis(EKeys::Gamepad_RightY) - Key(EKeys::Up, EKeys::Down), -1.0, 1.0);
+		// Smorzamento delle levette (regolazione del pad): filtro del primo ordine sui quattro assi.
+		if (StickSmoothS > 1e-4 && Dt > 0)
+		{
+			const double A = 1.0 - FMath::Exp(-Dt / StickSmoothS);
+			int32 n = 0;
+			for (int Ax : {LeftX, LeftY, RightX, RightY}) { StickSmooth[n] += (S.axes[Ax] - StickSmooth[n]) * A; S.axes[Ax] = StickSmooth[n]; ++n; }
+		}
 		S.axes[TriggerLeft] = FMath::Max(Axis(EKeys::Gamepad_LeftTriggerAxis), Down(EKeys::SpaceBar) ? 1.0 : 0.0);
 		S.axes[TriggerRight] = FMath::Max(Axis(EKeys::Gamepad_RightTriggerAxis), Down(EKeys::R) ? 1.0 : 0.0);
 		S.buttons[South] = Down(EKeys::Gamepad_FaceButton_Bottom);
@@ -1415,6 +1422,24 @@ void AMelDronePawn::ApplySettings()
 		P.mode = static_cast<mel::input::StickMode>(FMath::Clamp(S.StickMode, 1, 4));
 		P.deadzone = S.Deadzone / 100.0;
 		P.expo = S.Expo / 100.0;
+		// Ratei del controllore dalla regolazione del pad: quelli da volo acrobatico del drone di base (670°/s, imbardata
+		// 500°/s, 200°/s già vicino al centro) sono troppo bruschi per la corsa corta delle levette di un gamepad.
+		// I piloti automatici delle prove (comandi dalla riga di comando) tengono i ratei del drone di base.
+		if (!bManualInput)
+		{
+			mfm::FcConfig& Fc = Drone->fc().config();
+			Fc.rates.type = mfm::RatesType::Actual;
+			const double Ce = S.CenterPct / 100.0, Re = S.RateExpo / 100.0;
+			Fc.rates.roll = Fc.rates.pitch = {1.0, 0.0, Re, S.RollPitchMax * Ce, static_cast<double>(S.RollPitchMax)};
+			Fc.rates.yaw = {1.0, 0.0, Re, S.YawMax * Ce, static_cast<double>(S.YawMax)};
+			Fc.angleLimitDeg = S.AngleLimit;
+			Fc.throttleExpo = S.ThrottleExpo / 100.0;
+			StickSmoothS = S.Smoothing / 1000.0;
+			static const TCHAR* const PresetName[] = {TEXT("dolce"), TEXT("normale"), TEXT("sportivo"), TEXT("personale")};
+			UE_LOG(LogTemp, Display, TEXT("Melchior: regolazione del pad «%s»: imbardata %.0f°/s a un quarto di levetta, %.0f a metà, %d a fondo corsa; rollio e beccheggio fino a %d°/s; inclinazione massima %d°; smorzamento %d ms"),
+				   PresetName[FMath::Clamp(S.PadPreset, 0, 3)], mfm::applyRates(Fc.rates.type, Fc.rates.yaw, Pad ? 0.25 * (1.0 - P.expo) + P.expo * 0.015625 : 0.25),
+				   mfm::applyRates(Fc.rates.type, Fc.rates.yaw, 0.5 * (1.0 - P.expo) + P.expo * 0.125), S.YawMax, S.RollPitchMax, S.AngleLimit, S.Smoothing);
+		}
 		delete Pad;
 		Pad = new mel::input::Controller(P);
 	}

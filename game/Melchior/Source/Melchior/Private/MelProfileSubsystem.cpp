@@ -198,6 +198,8 @@ void UMelProfileSubsystem::Initialize(FSubsystemCollectionBase& Collection)
 			const int32 V = FCString::Atoi(*Val);
 			if (Key == TEXT("volume")) Settings.Volume = FMath::Clamp(V, 0, 150);
 			else if (Key == TEXT("modo_stick")) Settings.StickMode = FMath::Clamp(V, 1, 4);
+			else if (Key == TEXT("pad_preset")) Settings.ApplyPadPreset(V);
+			else if (Key == TEXT("imbardata_max")) { Settings.YawMax = FMath::Clamp(V, 60, 600); Settings.PadPreset = 3; }
 			else if (Key == TEXT("campo_visivo")) Settings.Fov = FMath::Clamp(V, 90, 150);
 			else if (Key == TEXT("qualita")) Settings.Quality = FMath::Clamp(V, 0, 3);
 			else if (Key == TEXT("scala_testi")) Settings.TextScale = FMath::Clamp(V, 100, 150);
@@ -245,6 +247,22 @@ void UMelProfileSubsystem::LoadSettings()
 	J->TryGetNumberField(TEXT("modo_stick"), S.StickMode);
 	J->TryGetNumberField(TEXT("zona_morta"), S.Deadzone);
 	J->TryGetNumberField(TEXT("expo"), S.Expo);
+	J->TryGetNumberField(TEXT("pad_preset"), S.PadPreset);
+	J->TryGetNumberField(TEXT("imbardata_max"), S.YawMax);
+	J->TryGetNumberField(TEXT("rollio_beccheggio_max"), S.RollPitchMax);
+	J->TryGetNumberField(TEXT("ratei_al_centro"), S.CenterPct);
+	J->TryGetNumberField(TEXT("curva_ratei"), S.RateExpo);
+	J->TryGetNumberField(TEXT("inclinazione_max"), S.AngleLimit);
+	J->TryGetNumberField(TEXT("curva_gas"), S.ThrottleExpo);
+	J->TryGetNumberField(TEXT("smorzamento_levette"), S.Smoothing);
+	S.PadPreset = FMath::Clamp(S.PadPreset, 0, 3);
+	S.YawMax = FMath::Clamp(S.YawMax, 60, 600);
+	S.RollPitchMax = FMath::Clamp(S.RollPitchMax, 120, 900);
+	S.CenterPct = FMath::Clamp(S.CenterPct, 10, 60);
+	S.RateExpo = FMath::Clamp(S.RateExpo, 0, 80);
+	S.AngleLimit = FMath::Clamp(S.AngleLimit, 20, 60);
+	S.ThrottleExpo = FMath::Clamp(S.ThrottleExpo, 0, 60);
+	S.Smoothing = FMath::Clamp(S.Smoothing, 0, 150);
 	J->TryGetNumberField(TEXT("campo_visivo"), S.Fov);
 	J->TryGetBoolField(TEXT("scossa_telecamera"), S.bCameraShake);
 	J->TryGetNumberField(TEXT("qualita"), S.Quality);
@@ -279,6 +297,14 @@ bool UMelProfileSubsystem::SaveSettings() const
 	J->SetNumberField(TEXT("modo_stick"), S.StickMode);
 	J->SetNumberField(TEXT("zona_morta"), S.Deadzone);
 	J->SetNumberField(TEXT("expo"), S.Expo);
+	J->SetNumberField(TEXT("pad_preset"), S.PadPreset);
+	J->SetNumberField(TEXT("imbardata_max"), S.YawMax);
+	J->SetNumberField(TEXT("rollio_beccheggio_max"), S.RollPitchMax);
+	J->SetNumberField(TEXT("ratei_al_centro"), S.CenterPct);
+	J->SetNumberField(TEXT("curva_ratei"), S.RateExpo);
+	J->SetNumberField(TEXT("inclinazione_max"), S.AngleLimit);
+	J->SetNumberField(TEXT("curva_gas"), S.ThrottleExpo);
+	J->SetNumberField(TEXT("smorzamento_levette"), S.Smoothing);
 	J->SetNumberField(TEXT("campo_visivo"), S.Fov);
 	J->SetBoolField(TEXT("scossa_telecamera"), S.bCameraShake);
 	J->SetNumberField(TEXT("qualita"), S.Quality);
