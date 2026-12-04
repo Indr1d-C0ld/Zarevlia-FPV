@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Zarevlia FPV — Comandi e tecnica di volo</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 17mm 15mm; }
+  * { box-sizing: border-box; }
+  html { font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; font-size: 9.3pt; line-height: 1.38; color: #1b2026; }
+  body { margin: 0; }
+  h1 { font-size: 25pt; margin: 0 0 2mm; letter-spacing: -0.3pt; }
+  h2 { font-size: 14pt; margin: 0 0 3mm; padding-bottom: 1.4mm; border-bottom: 1.6pt solid #b9731a; break-after: avoid; }
+  h3 { font-size: 10.6pt; margin: 4.2mm 0 1.4mm; color: #8a5210; break-after: avoid; }
+  p { margin: 0 0 2.2mm; }
+  section { break-before: page; }
+  section.first { break-before: auto; }
+  .sub { font-size: 11.5pt; color: #56606b; margin-bottom: 7mm; }
+  .meta { font-size: 8.6pt; color: #6a737d; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 3.5mm; break-inside: avoid; }
+  th { text-align: left; font-size: 8.2pt; text-transform: uppercase; letter-spacing: 0.4pt; color: #6a737d; border-bottom: 0.8pt solid #9aa3ad; padding: 1.2mm 1.6mm; }
+  td { padding: 1.05mm 1.6mm; border-bottom: 0.4pt solid #d9dde2; vertical-align: top; }
+  tr.grp td { background: #f3ede3; font-weight: bold; color: #8a5210; font-size: 8.8pt; letter-spacing: 0.3pt; }
+  .k { font-family: "DejaVu Sans Mono", monospace; font-size: 8.4pt; background: #eef0f3; border: 0.5pt solid #c3c9d0; border-radius: 2pt; padding: 0 2.6pt; white-space: nowrap; }
+  .box { border: 0.8pt solid #c9b08a; background: #fbf6ec; border-radius: 3pt; padding: 2.6mm 3.4mm; margin: 2mm 0 3.5mm; break-inside: avoid; }
+  .box.warn { border-color: #c58a80; background: #fbf0ee; }
+  .box b:first-child { color: #8a5210; }
+  .box.warn b:first-child { color: #9c3324; }
+  ol, ul { margin: 0 0 2.5mm; padding-left: 5.5mm; }
+  li { margin-bottom: 0.9mm; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .num td:nth-child(n+2) { font-variant-numeric: tabular-nums; }
+  .toc td { border: none; padding: 0.7mm 1.6mm; }
+  .toc td:last-child { text-align: right; color: #6a737d; }
+  svg text { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; }
+  .small { font-size: 8.6pt; color: #56606b; }
+  .tight td { padding-top: 0.7mm; padding-bottom: 0.7mm; }
+  .tight + .box, .tight + .box + .box { padding: 1.8mm 3mm; margin: 1.6mm 0; font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<section class="first">
+<h1>Zarevlia FPV</h1>
+<div class="sub">Comandi, tecnica di volo e azioni possibili — riferimento del pilota</div>
+
+<p>Questo documento raccoglie tutto ciò che si può fare ai comandi del gioco nello stato attuale: la mappatura di pad e tastiera, la procedura per armare e decollare, il comportamento del drone nelle tre modalità di volo, la gestione di video e radio, la stazione di terra, i compiti e il drone madre. In gioco, <span class="k">H</span> (o <span class="k">Start</span> sul pad) mostra un riassunto dei comandi.</p>
+<p class="meta">Aggiornato al 3 dicembre. I valori numerici vengono dal codice e dal banco prova del simulatore. Il teatro, le fazioni e i mezzi sono di fantasia; il combattimento è astratto (indici e punteggio).</p>
+
+<h3>Contenuto</h3>
+<table class="toc">
+<tr><td>1. Il pad: schema e mappatura</td><td>pagina 1</td></tr>
+<tr><td>2. Tutti i comandi, pad e tastiera</td><td>pagina 2</td></tr>
+<tr><td>3. Armare, decollare, atterrare</td><td>pagina 3</td></tr>
+<tr><td>4. Modalità di volo e tecnica di manovra</td><td>pagina 4</td></tr>
+<tr><td>5. Il drone: prestazioni e limiti</td><td>pagina 5</td></tr>
+<tr><td>6. Video, radio e schermo</td><td>pagina 6</td></tr>
+<tr><td>7. Stazione di terra, compiti, drone madre</td><td>pagina 7</td></tr>
+<tr><td>8. Colpire un bersaglio: sgancio, picchiata, attacco, analisi del colpo</td><td>pagine 8–9</td></tr>
+<tr><td>9. Menu, profili, impostazioni, statistiche</td><td>pagina 10</td></tr>
+<tr><td>10. Avvio del gioco e problemi comuni</td><td>pagina 11</td></tr>
+</table>
+
+<h2 style="margin-top:6mm">1. Il pad: schema e mappatura</h2>
+<p>Il gioco usa la disposizione «modo 2», la più diffusa fra i piloti: la levetta sinistra comanda gas e imbardata, la destra beccheggio e rollio. Qualunque pad che il sistema vede come controller standard funziona (quello di prova è visto come «X360 Controller»).</p>
+
+<svg viewBox="0 0 700 330" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="#3a424c" stroke-width="1.6">
+    <path d="M225 95 Q350 70 475 95 Q520 100 540 150 L570 245 Q578 285 545 288 Q520 288 498 250 L470 215 L230 215 L202 250 Q180 288 155 288 Q122 285 130 245 L160 150 Q180 100 225 95 Z" fill="#f4f5f7"/>
+    <rect x="212" y="72" width="62" height="16" rx="6" fill="#e3e6ea"/>
+    <rect x="426" y="72" width="62" height="16" rx="6" fill="#e3e6ea"/>
+    <rect x="220" y="52" width="46" height="16" rx="5" fill="#d3d8de"/>
+    <rect x="434" y="52" width="46" height="16" rx="5" fill="#d3d8de"/>
+    <circle cx="232" cy="140" r="24" fill="#dfe3e8"/><circle cx="232" cy="140" r="13" fill="#b8bfc8"/>
+    <circle cx="410" cy="190" r="24" fill="#dfe3e8"/><circle cx="410" cy="190" r="13" fill="#b8bfc8"/>
+    <path d="M282 178 h12 v-12 h12 v12 h12 v12 h-12 v12 h-12 v-12 h-12 z" fill="#dfe3e8"/>
+    <circle cx="468" cy="118" r="9" fill="#fff"/><circle cx="490" cy="140" r="9" fill="#fff"/>
+    <circle cx="446" cy="140" r="9" fill="#fff"/><circle cx="468" cy="162" r="9" fill="#fff"/>
+    <rect x="322" y="132" width="18" height="9" rx="4" fill="#fff"/><rect x="362" y="132" width="18" height="9" rx="4" fill="#fff"/>
+  </g>
+  <g font-size="9" text-anchor="middle" fill="#3a424c" font-weight="bold">
+    <text x="468" y="121">Y</text><text x="490" y="143">B</text><text x="446" y="143">X</text><text x="468" y="165">A</text>
+  </g>
+  <g stroke="#b9731a" stroke-width="0.9" fill="none">
+    <path d="M220 60 H150"/><path d="M212 80 H150"/><path d="M208 140 H150"/><path d="M282 190 L200 244 H150"/>
+    <path d="M331 132 V30 H300"/><path d="M371 132 V30 H400"/>
+    <path d="M480 60 H550"/><path d="M488 80 H550"/><path d="M468 109 V100 H550"/><path d="M499 140 H550"/>
+    <path d="M446 149 V236 H546"/><path d="M468 171 V214 H546"/><path d="M410 214 V300 H550"/>
+  </g>
+  <g font-size="10.2" fill="#1b2026">
+    <g text-anchor="end">
+      <text x="146" y="57"><tspan font-weight="bold">Grilletto sinistro</tspan></text><text x="146" y="68" font-size="9">armare (tenere 1 s) · disarmare</text>
+      <text x="146" y="84"><tspan font-weight="bold">Dorsale sinistro</tspan> <tspan font-size="9">menu rapido</tspan></text>
+      <text x="146" y="137"><tspan font-weight="bold">Levetta sinistra</tspan></text><text x="146" y="149" font-size="9">su/giù gas · destra/sinistra imbardata</text>
+      <text x="146" y="241"><tspan font-weight="bold">Croce</tspan></text><text x="146" y="257" font-size="9">su telecamera · destra OSD</text><text x="146" y="268" font-size="9">sinistra canale video</text>
+      <text x="296" y="27"><tspan font-weight="bold">Back</tspan> <tspan font-size="9">schede della stazione</tspan></text>
+    </g>
+    <text x="404" y="27"><tspan font-weight="bold">Start</tspan> <tspan font-size="9">pausa · Back+Start: spoletta</tspan></text>
+    <text x="554" y="57"><tspan font-weight="bold">Grilletto destro</tspan></text><text x="554" y="68" font-size="9">sgancio (a spoletta armata)</text>
+    <text x="554" y="84"><tspan font-weight="bold">Dorsale destro</tspan> <tspan font-size="9">zoom della carta</tspan></text>
+    <text x="554" y="104"><tspan font-weight="bold">Y</tspan> <tspan font-size="9">modalità di volo</tspan></text>
+    <text x="554" y="144"><tspan font-weight="bold">B</tspan> <tspan font-size="9">rifiuta il compito</tspan></text>
+    <text x="556" y="218"><tspan font-weight="bold">A</tspan> <tspan font-size="9">accetta il compito</tspan></text>
+    <text x="556" y="240"><tspan font-weight="bold">X</tspan> <tspan font-size="9">raddrizza (tenere)</tspan></text>
+    <text x="554" y="297"><tspan font-weight="bold">Levetta destra</tspan></text><text x="554" y="309" font-size="9">su/giù beccheggio · lati rollio</text><text x="554" y="320" font-size="9">clic: stazione di terra</text>
+  </g>
+</svg>
+<p class="small">Y, A e B valgono per i compiti solo con la stazione di terra aperta; in volo Y cambia la modalità. Il pulsante centrale del pad, se c'è, apre anch'esso la stazione di terra.</p>
+</section>
+
+<section style="font-size:9.1pt">
+<h2>2. Tutti i comandi, pad e tastiera</h2>
+<table class="tight">
+<tr><th style="width:47%">Azione</th><th style="width:25%">Tastiera</th><th>Pad</th></tr>
+<tr class="grp"><td colspan="3">VOLO</td></tr>
+<tr><td>Gas (su e giù)</td><td><span class="k">W</span> <span class="k">S</span></td><td>levetta sinistra, verticale</td></tr>
+<tr><td>Imbardata (ruota a sinistra e a destra)</td><td><span class="k">A</span> <span class="k">D</span></td><td>levetta sinistra, orizzontale</td></tr>
+<tr><td>Beccheggio (avanti e indietro)</td><td><span class="k">↑</span> <span class="k">↓</span></td><td>levetta destra, verticale</td></tr>
+<tr><td>Rollio (inclina a sinistra e a destra)</td><td><span class="k">←</span> <span class="k">→</span></td><td>levetta destra, orizzontale</td></tr>
+<tr><td>Armare: gas in basso e tenere 1 s. Da armati: disarma subito</td><td><span class="k">Spazio</span></td><td>grilletto sinistro</td></tr>
+<tr><td>Modalità di volo: ANGOLO → QUOTA → ACRO</td><td><span class="k">Tab</span></td><td>Y</td></tr>
+<tr><td>Raddrizzare il drone capovolto (tenere 0,5 s, da disarmati)</td><td><span class="k">T</span></td><td>X</td></tr>
+<tr><td>Spoletta: arma o mette in sicura (tenere 0,5 s)</td><td><span class="k">F</span></td><td>Back + Start</td></tr>
+<tr><td>Sgancio del carico, solo a spoletta armata</td><td><span class="k">R</span></td><td>grilletto destro</td></tr>
+<tr><td>Nel vano del drone madre: rilascio dell'FPV</td><td><span class="k">Spazio</span></td><td>grilletto sinistro</td></tr>
+<tr class="grp"><td colspan="3">SCHERMO E RADIO</td></tr>
+<tr><td>Schermata dei comandi</td><td><span class="k">H</span></td><td>dal menu di pausa</td></tr>
+<tr><td>Disposizione dell'OSD (ciclo)</td><td><span class="k">O</span></td><td>croce a destra</td></tr>
+<tr><td>Telecamera: giorno o bassa luce</td><td><span class="k">C</span></td><td>croce in su</td></tr>
+<tr><td>Canale video (8 canali, ciclo)</td><td><span class="k">X</span></td><td>croce a sinistra</td></tr>
+<tr><td>Telecamera ventrale (guarda in giù) o di volo</td><td><span class="k">V</span></td><td>dorsale destro</td></tr>
+<tr><td>Potenza del trasmettitore video: 25, 200, 600 mW</td><td><span class="k">P</span></td><td>dorsale sinistro + X</td></tr>
+<tr><td>Menu rapido (tenere)</td><td><span class="k">Q</span></td><td>dorsale sinistro</td></tr>
+<tr><td>Riquadro dei compiti, aperto o ridotto a striscia</td><td><span class="k">G</span></td><td>—</td></tr>
+<tr><td>Missione: briefing o debriefing; accetta, rifiuta</td><td><span class="k">J</span> · <span class="k">I</span> <span class="k">U</span></td><td>dorsale sin. + croce giù · A, B</td></tr>
+<tr class="grp"><td colspan="3">STAZIONE DI TERRA</td></tr>
+<tr><td>Aprire e chiudere</td><td><span class="k">M</span></td><td>clic della levetta destra</td></tr>
+<tr><td>Schede: collegamenti, missione, drone</td><td><span class="k">1</span> <span class="k">2</span> <span class="k">3</span></td><td>Back (le scorre)</td></tr>
+<tr><td>Zoom della carta</td><td><span class="k">+</span> <span class="k">−</span></td><td>dorsali</td></tr>
+<tr><td>Carta larga oppure centrata sul drone</td><td><span class="k">V</span></td><td>—</td></tr>
+<tr><td>Compiti: scegli il successivo, accetta, rifiuta</td><td><span class="k">N</span> <span class="k">Invio</span> <span class="k">Backspace</span></td><td>Y, A, B</td></tr>
+<tr><td>Copertura radio prevista a 20, 50, 120 m, poi spenta</td><td><span class="k">K</span></td><td>—</td></tr>
+<tr><td>Rilevamento goniometrico dei disturbatori</td><td><span class="k">B</span></td><td>—</td></tr>
+<tr><td>A terra e disarmati: cambia drone (radio o fibra)</td><td><span class="k">D</span></td><td>—</td></tr>
+<tr><td>A terra e disarmati: cambia ripetitore</td><td><span class="k">R</span></td><td>—</td></tr>
+<tr><td>Menu di pausa (il volo e il mondo si fermano)</td><td><span class="k">Esc</span></td><td>Start (tocco breve)</td></tr>
+<tr><td>A terra e disarmati: nessun carico, carico da sgancio, carica d'urto</td><td><span class="k">L</span></td><td>—</td></tr>
+<tr><td>Nel vano del drone madre: salta il trasferimento</td><td><span class="k">T</span></td><td>—</td></tr>
+</table>
+
+<div class="box"><b>Note.</b> <span class="k">D</span>, <span class="k">R</span>, <span class="k">T</span> e <span class="k">B</span> hanno una funzione in volo e un'altra con la stazione di terra aperta. I compiti si gestiscono da tastiera anche a stazione chiusa; dal pad solo a stazione aperta, perché in volo Y cambia la modalità. I tasti sono tutto o niente (<span class="k">W</span> vale la levetta a fondo corsa): si decolla e si vola, ma per volare davvero serve il pad. La croce in giù è riservata al cicalino di ricerca, non ancora attivo.</div>
+</section>
+
+<section>
+<h2>3. Armare, decollare, atterrare</h2>
+<p>A terra, finché il drone non vola, al centro dello schermo c'è un riquadro di guida: mostra le due condizioni per armare con <b>[SI]</b> o <b>[NO]</b> dal vivo, il valore della levetta del gas, la barra del grilletto, se il gioco ha visto il pad e la modalità scelta.</p>
+
+<h3>Armare</h3>
+<ol>
+<li><b>Gas tutto in basso</b>: levetta sinistra in giù fino a fondo corsa (valore sotto −0,80), oppure <span class="k">S</span>.</li>
+<li><b>Grilletto sinistro tenuto per 1 secondo</b>, oppure <span class="k">Spazio</span>. L'ordine non conta: il drone si arma appena le due condizioni sono vere insieme.</li>
+<li>Compare <b>ARMATO</b>: le eliche girano al minimo (5,5 % del gas). Si può rilasciare il grilletto.</li>
+</ol>
+<p>Il drone non si arma se è inclinato di oltre 25°: se è capovolto va prima raddrizzato (vedi sotto).</p>
+
+<h3>Decollare: la frizione del gas</h3>
+<p>La levetta di un pad torna al centro da sola. Per questo <b>al centro il gas vale quello di hovering</b>, non la metà: sopra il centro si sale, sotto si scende. Se valesse subito, il drone appena armato salterebbe in aria. Perciò dopo l'armamento il gas resta al minimo finché la levetta non supera il 20 % sopra il centro: quello è l'innesto della frizione.</p>
+<ol>
+<li>Da armato, riporta la levetta al centro: non succede nulla, il gas è ancora al minimo.</li>
+<li>Spingi la levetta sinistra in su, oltre il centro (o <span class="k">W</span>): la frizione si innesta e il drone sale.</li>
+<li>Riporta la levetta al centro: il drone resta più o meno in hovering.</li>
+</ol>
+
+<div class="box"><b>Il gas al centro non tiene la quota.</b> In ANGOLO e in ACRO la levetta al centro dà il gas di hovering stimato, non una quota fissa: in salita la spinta cala da sola e il drone rallenta, col vento o inclinato scende. Per tenere la quota senza pensarci c'è la modalità QUOTA.</div>
+
+<h3>Atterrare e disarmare</h3>
+<ol>
+<li>Rallenta e porta il drone in hovering basso, sopra un punto piano.</li>
+<li>Scendi piano con la levetta appena sotto il centro: sotto i 2 m l'effetto suolo aumenta la spinta e il drone «galleggia».</li>
+<li>A terra, premi una volta il grilletto sinistro (o <span class="k">Spazio</span>): disarma subito.</li>
+</ol>
+
+<div class="box warn"><b>Il disarmo è immediato anche in volo.</b> Una pressione del grilletto sinistro da armati ferma i motori all'istante, a qualunque quota. È il comando d'emergenza se il drone è fuori controllo vicino a terra; per sbaglio, in volo, è una caduta.</div>
+
+<h3>Urti e drone capovolto</h3>
+<table class="num">
+<tr><th style="width:60%">Esito dell'urto</th><th>Velocità d'impatto</th></tr>
+<tr><td>Nessun danno</td><td>impatto sotto 2 m/s</td></tr>
+<tr><td>Danni lievi: eliche, bracci piegati, antenne, telecamera</td><td>fra 2 e 5 m/s</td></tr>
+<tr><td>Danni seri, crescenti con la velocità</td><td>fra 5 e 14 m/s</td></tr>
+<tr><td>Telaio rotto: il drone non vola più</td><td>oltre 14 m/s</td></tr>
+</table>
+<p>Un drone danneggiato vola peggio: meno spinta dalle eliche rovinate, vibrazioni, antenne che perdono guadagno. Se dopo un atterraggio duro il drone è capovolto: da disarmati tieni <span class="k">T</span> (o X sul pad) per mezzo secondo per attivare il raddrizzamento, arma, poi spingi la levetta destra verso il lato da sollevare. I motori di quel lato girano al contrario e ribaltano il drone. Disarma, disattiva il raddrizzamento allo stesso modo e riarma normalmente.</p>
+</section>
+
+<section>
+<h2>4. Modalità di volo e tecnica di manovra</h2>
+<p>Con il pad si parte in <b>ANGOLO</b>. <span class="k">Tab</span> o Y passano a QUOTA, poi ad ACRO, poi di nuovo ad ANGOLO. La modalità attiva è scritta sull'OSD, anche da disarmati.</p>
+<table>
+<tr><th style="width:13%">Modalità</th><th style="width:29%">Levetta destra</th><th style="width:29%">Gas</th><th>Quando usarla</th></tr>
+<tr><td><b>ANGOLO</b></td><td>Comanda l'inclinazione, fino a 60°. Al centro il drone torna in piano da solo.</td><td>Centro = gas di hovering. La quota la tieni tu.</td><td>Per imparare, per avvicinamenti precisi, per osservare.</td></tr>
+<tr><td><b>QUOTA</b></td><td>Come in ANGOLO: inclinazione, con ritorno in piano.</td><td>Comanda la velocità verticale: su fino a 5 m/s, giù fino a 3 m/s. Al centro (±10 %) tiene la quota col barometro.</td><td>Trasferimenti lunghi, osservazione da fermo, mentre guardi la carta.</td></tr>
+<tr><td><b>ACRO</b></td><td>Comanda la velocità di rotazione, fino a 670°/s. Al centro il drone resta inclinato com'è.</td><td>Centro = gas di hovering. La quota la tieni tu.</td><td>Volo veloce e manovre strette. Nessun aiuto: richiede pratica.</td></tr>
+</table>
+<p class="small">L'imbardata è sempre una velocità di rotazione (fino a 500°/s in ACRO). Se il barometro non è valido, QUOTA ripiega su ANGOLO.</p>
+
+<h3>Come si muove un multirotore</h3>
+<ul>
+<li><b>Per avanzare si inclina.</b> Il drone non ha un «acceleratore in avanti»: beccheggio in avanti e la spinta delle eliche, prima tutta verso l'alto, ne dà una parte in avanti. Quella parte la toglie alla portanza: inclinato, a parità di gas, il drone scende. Più inclini, più gas serve.</li>
+<li><b>Per frenare si inclina al contrario.</b> Togliere il beccheggio non ferma il drone: lo ferma la resistenza dell'aria, lentamente. Per fermarsi in fretta si tira indietro e si dà gas.</li>
+<li><b>La virata coordinata</b> usa tre comandi insieme: rollio verso l'interno, imbardata dallo stesso lato, un po' di gas in più. Con la sola imbardata il drone ruota ma continua a scivolare nella direzione di prima.</li>
+<li><b>La telecamera è inclinata verso l'alto.</b> In volo veloce il drone è piegato in avanti e la telecamera guarda dritto; in hovering guarda il cielo. In hovering l'orizzonte sta in basso nell'immagine: è normale. Negli angoli bassi si intravedono le eliche anteriori: segnano l'ingombro del drone.</li>
+<li><b>Il vento sposta tutto.</b> Controvento serve più inclinazione per la stessa velocità al suolo e la batteria dura meno; la striscia in alto riporta vento e direzione.</li>
+</ul>
+
+<h3>Una progressione per imparare</h3>
+<ol>
+<li><b>QUOTA, hovering.</b> Decolla, sali a 10–20 m, lascia tutto: il drone sta fermo. Prova l'imbardata da sola, poi piccoli spostamenti con la levetta destra.</li>
+<li><b>QUOTA, percorsi.</b> Vola in avanti, fermati frenando, torna al punto di partenza. Poi un rettangolo, poi un otto, con virate coordinate.</li>
+<li><b>ANGOLO.</b> Stessi esercizi tenendo la quota col gas. È qui che si impara il legame fra inclinazione e gas.</li>
+<li><b>ACRO, in quota.</b> Sali ad almeno 50 m. Piccoli comandi: la levetta destra si riporta al centro appena raggiunta l'inclinazione voluta, e per tornare in piano serve il comando opposto.</li>
+</ol>
+
+<div class="box"><b>Mentre guardi la stazione di terra il drone vola da solo.</b> Con la stazione aperta le levette non comandano: il drone prosegue nella modalità corrente con le levette al centro e il gas di hovering. In QUOTA o in ANGOLO resta fermo o deriva piano; in ACRO mantiene l'inclinazione che aveva, ed è un rischio vero. Passa in QUOTA prima di aprire la carta.</div>
+</section>
+
+<section>
+<h2>5. Il drone: prestazioni e limiti</h2>
+<p>Due droni, scelti a terra dalla stazione (<span class="k">D</span>) o all'avvio: <b>Vespra-7</b>, quadricottero da 7 pollici con collegamento radio, e <b>Vespra-F</b>, lo stesso con il video e i comandi su fibra ottica. I valori vengono dal banco prova del simulatore.</p>
+<table class="num">
+<tr><th style="width:40%">Vespra-7</th><th>Senza carico, 15 °C</th><th>Carico 0,6 kg, 15 °C</th><th>Carico 0,6 kg, −15 °C</th></tr>
+<tr><td>Massa al decollo</td><td>1,51 kg</td><td>2,11 kg</td><td>2,11 kg</td></tr>
+<tr><td>Spinta massima / peso</td><td>7,8</td><td>5,6</td><td>5,7</td></tr>
+<tr><td>Gas di hovering</td><td>30 %</td><td>37 %</td><td>35 %</td></tr>
+<tr><td>Corrente di hovering</td><td>12 A</td><td>19 A</td><td>19 A</td></tr>
+<tr><td>Autonomia in hovering</td><td>37 min</td><td>23 min</td><td>22 min</td></tr>
+<tr><td>Salita a gas pieno, dopo 4 s</td><td>25 m/s</td><td>22 m/s</td><td>15 m/s</td></tr>
+</table>
+<p>Si vola senza carico, salvo montarlo a terra per un ingaggio (<span class="k">L</span> nella stazione, o <span class="k">-MelCarico=0.6</span>): il drone pesa 0,6 kg in più, consuma di più e allo sgancio ha un sussulto verso l'alto di circa 30 cm.</p>
+
+<h3>Batteria</h3>
+<ul>
+<li>Pacco a 6 celle, 25,2 V da carico; l'autonomia è calcolata fino a 3,2 V per cella.</li>
+<li>L'autonomia in hovering è il massimo: in volo veloce e controvento il consumo sale molto. Tieni d'occhio tensione per cella, corrente e capacità consumata sull'OSD.</li>
+<li>Sotto sforzo la tensione cala (a gas pieno la corrente di picco supera i 200 A): se la cella scende troppo in salita, alleggerisci il gas.</li>
+<li>Al freddo la batteria rende meno: a −15 °C la salita a gas pieno si riduce di un terzo.</li>
+</ul>
+
+<h3>Perdita del collegamento: failsafe</h3>
+<table>
+<tr><th style="width:24%">Stadio</th><th>Cosa fa il drone</th></tr>
+<tr><td>Primo secondo</td><td>Tiene gli ultimi comandi validi.</td></tr>
+<tr><td>Dopo 1 s</td><td>Atterraggio automatico: si livella e scende a 1,5 m/s.</td></tr>
+<tr><td>Collegamento tornato</td><td>Dopo 0,5 s di segnale valido i comandi tornano al pilota.</td></tr>
+</table>
+<p>La qualità del collegamento (LQ), la potenza ricevuta e il rapporto segnale/rumore sono in alto a sinistra sull'OSD. Quando LQ cala, la prima cosa da fare è <b>salire</b>: quasi sempre è il terreno o la vegetazione fra drone e stazione.</p>
+
+<h3>Vespra-F: la fibra</h3>
+<ul>
+<li>Video e comandi passano nella fibra: nessun disturbo radio, nessuna emissione rilevabile, immagine sempre piena.</li>
+<li>La bobina pesa e la fibra ha una lunghezza: l'OSD «Fibra» mostra quanta ne resta. Finita la fibra, finito il volo.</li>
+<li>La fibra si può impigliare e rompere: evita di volare sotto i rami e di tornare sui tuoi passi attorno a ostacoli.</li>
+</ul>
+</section>
+
+<section>
+<h2>6. Video, radio e schermo</h2>
+<h3>Video analogico e digitale</h3>
+<table class="tight">
+<tr><th style="width:18%">Tipo</th><th>Come degrada</th><th style="width:30%">Cosa fare</th></tr>
+<tr><td><b>Analogico</b> (predefinito)</td><td>Con gradualità: neve, righe e perdita di colore crescono man mano che il segnale cala. Si vola anche con l'immagine sporca.</td><td>Hai margine: sali o torna indietro quando la neve aumenta.</td></tr>
+<tr><td><b>Digitale</b> (<span class="k">-MelVideo=digitale</span>)</td><td>A scalino: immagine piena fin quasi al limite, poi blocchi (sotto 10 dB di rapporto segnale/rumore), immagine ferma (sotto 7 dB), «nessun segnale video» (sotto 6 dB).</td><td>Ai primi blocchi inverti subito: fra blocchi e schermo nero ci sono pochi decibel.</td></tr>
+</table>
+<p>Con il digitale gli occhiali mostrano Mbit/s e latenza; l'OSD resta nitido anche con l'immagine degradata.</p>
+
+<h3>Potenza e canale del trasmettitore video</h3>
+<ul>
+<li><b>Potenza</b> (<span class="k">P</span>): 25, 200 o 600 mW. Più potenza vuol dire più portata, ma anche più consumo, più calore del trasmettitore e più facilità di essere rilevati.</li>
+<li><b>Canale</b> (<span class="k">X</span>): 8 canali. Cambialo se un disturbatore copre quello in uso; la scheda «collegamenti» della stazione mostra dove sta il disturbo.</li>
+</ul>
+<p class="small">Riferimento da una sola prova a bassa quota, con 200 mW e video digitale: primi blocchi a circa 1,1 km dalla stazione, immagine ferma a circa 1,6 km.</p>
+
+<h3>Lo schermo in volo</h3>
+<ul>
+<li><b>OSD</b>: <span class="k">O</span> scorre le disposizioni: Completo, Essenziale, Addestramento, Ricognizione, Attacco, Lungo raggio, Fibra, Completo fibra.</li>
+<li><b>Striscia in alto</b>: data e ora del mondo, temperatura, vento, visibilità, numero di compiti e punteggio. <span class="k">G</span> la apre nel riquadro completo dei compiti.</li>
+<li><b>Menu rapido</b> (<span class="k">Q</span> o dorsale sinistro, tenuto): i comandi che si danno senza lasciare il volo, disposti a croce come sul pad.</li>
+<li><b>Telecamera</b> (<span class="k">C</span>): giorno o bassa luce, per l'alba, il tramonto e la notte.</li>
+</ul>
+
+<h3>Cosa si sente</h3>
+<p>L'audio è sintetizzato dai giri veri dei motori: <b>il gas si sente</b>, e un'elica rovinata dà un ronzio grave e ruvido. In più: l'aria in velocità, il fruscio dentro una chioma, urti e schianto, i toni dei regolatori (accensione, armamento a salire, disarmo a scendere) e gli allarmi: tre toni acuti per il failsafe, due toni bassi ogni 12 s per la batteria sotto 3,5 V per cella, un avviso per compito offerto e concluso.</p>
+<h3>Cosa leggere sull'OSD «Completo»</h3>
+<table class="tight">
+<tr><th style="width:26%">Zona</th><th>Dati</th></tr>
+<tr><td>In alto a sinistra</td><td>Qualità del collegamento (LQ), potenza ricevuta in dBm, rapporto segnale/rumore, modalità di volo, gas.</td></tr>
+<tr><td>In alto al centro</td><td>Bussola e prua in gradi.</td></tr>
+<tr><td>In alto a destra</td><td>Tempo di volo, satelliti, potenza del trasmettitore video, canale, temperatura dei motori, ripetitore in uso.</td></tr>
+<tr><td>Al centro</td><td>Orizzonte artificiale, mirino, barre laterali, inclinazione della telecamera, avvisi.</td></tr>
+<tr><td>In basso</td><td>Autonomia stimata, tensione del pacco e per cella, potenza e corrente, capacità consumata, stato della spoletta, direzione e distanza della stazione, velocità verticale, quota, velocità al suolo, coordinate di griglia.</td></tr>
+</table>
+</section>
+
+<section style="font-size:8.7pt; line-height:1.3">
+<h2>7. Stazione di terra, compiti, drone madre</h2>
+<h3>La stazione di terra</h3>
+<p><span class="k">M</span> o il clic della levetta destra aprono il tablet del pilota, con tre schede.</p>
+<table class="tight">
+<tr><th style="width:22%">Scheda</th><th>Contenuto e azioni</th></tr>
+<tr><td><b>1 · Collegamenti</b></td><td>Carta con stazione, drone e traccia di volo; storia di 60 s di comando e video; disturbi. <span class="k">K</span> calcola la copertura prevista a 20, 50 o 120 m di quota; <span class="k">B</span> prende un rilevamento goniometrico dei disturbatori.</td></tr>
+<tr><td><b>2 · Missione</b></td><td>Compiti offerti e accettati, punteggio del reparto, compiti completati e perdite.</td></tr>
+<tr><td><b>3 · Drone</b></td><td>Stato del drone, del ripetitore e del drone madre. A terra e disarmati: <span class="k">D</span> cambia drone, <span class="k">R</span> cambia ripetitore.</td></tr>
+</table>
+
+<h3>Le missioni</h3>
+<p>Il comando propone una <b>missione</b>: uno o due obiettivi nello stesso settore, con un premio in più se riescono tutti. <span class="k">J</span> apre il <b>briefing</b>: carta con base, rotta e obiettivi, situazione, esecuzione con tempi e autonomia, minacce, meteo, allestimento consigliato, regole d'ingaggio. <span class="k">I</span> la accetta, <span class="k">U</span> la rifiuta. A missione conclusa si apre il <b>debriefing</b>: giudizio, rotta volata, punti voce per voce, dati del volo, analisi e cronologia. Una violazione delle regole d'ingaggio tiene il giudizio a «sufficiente» al massimo. Dal pad: dorsale sinistro tenuto e croce in giù aprono la schermata, A accetta, B rifiuta.</p>
+<h3>I compiti</h3>
+<ol>
+<li>Il comando offre compiti: compaiono nella striscia in alto e nel riquadro (<span class="k">G</span>).</li>
+<li><span class="k">N</span> sceglie il successivo, <span class="k">Invio</span> lo accetta, <span class="k">Backspace</span> lo rifiuta.</li>
+<li>Per un compito di osservazione: raggiungi la zona indicata sulla carta e tienila sotto osservazione finché il riquadro dei compiti non lo segna concluso.</li>
+<li>Per un <b>ingaggio</b>: monta il carico a terra, raggiungi il punto, arma la spoletta (<span class="k">F</span> o Back + Start) e sgancia (<span class="k">R</span> o grilletto destro) in modo che il carico cada entro 40 m dal punto. Il carico prosegue con la velocità del drone: sgancia prima di esserci sopra, o da fermo, guardando in giù con la telecamera ventrale (<span class="k">V</span>). Se il carico, o il drone stesso in picchiata, raggiunge un mezzo o un apparato, un riquadro in basso a destra mostra l'analisi del colpo: parti raggiunte, danno, conseguenze.</li>
+<li>A compito concluso il punteggio sale (un'osservazione vale intorno a 185 punti). Lo fanno scendere le perdite (un drone madre perso: −150) e le <b>violazioni delle regole d'ingaggio</b>: carico fuori dalla zona autorizzata −100, sgancio senza un ingaggio accettato −200.</li>
+</ol>
+
+<h3>I ripetitori</h3>
+<table class="tight">
+<tr><th style="width:26%">Ripetitore</th><th>Cos'è</th><th style="width:34%">Pro e contro</th></tr>
+<tr><td>Nessuno</td><td>Collegamento diretto con la stazione.</td><td>Semplice; portata limitata dal terreno.</td></tr>
+<tr><td><b>Celvo-A</b>, aerostato</td><td>Ripetitore in quota sopra la stazione.</td><td>Vede oltre i rilievi; fermo dov'è.</td></tr>
+<tr><td><b>Torvi-R</b>, a terra</td><td>Ripetitore su un'altura.</td><td>Copre una valle; utile solo attorno a sé.</td></tr>
+<tr><td><b>Albatra-M</b>, drone madre</td><td>Ala fissa che porta l'FPV nel vano e fa da ripetitore in orbita.</td><td>Porta l'FPV lontano con la batteria piena; è esposto.</td></tr>
+</table>
+
+<h3>Volare con il drone madre</h3>
+<ol>
+<li>Scegli il ripetitore Albatra-M a terra (<span class="k">R</span> nella stazione) e accetta un compito: il drone madre decolla con l'FPV nel vano e va a orbitare 1,5 km prima della zona.</li>
+<li>Durante il trasferimento un avviso in basso mostra la distanza dall'orbita. <span class="k">T</span>, nella stazione, salta il trasferimento; il volo è calcolato lo stesso, batteria compresa.</li>
+<li><b>Armare rilascia l'FPV</b> (grilletto sinistro o <span class="k">Spazio</span>): il drone esce dal vano già in volo, alla quota dell'orbita. Scendi verso la zona; il video passa dal drone madre.</li>
+<li>Finché l'FPV vola, il drone madre resta in orbita a fare da ripetitore.</li>
+</ol>
+<div class="box warn"><b>L'esposizione del drone madre.</b> Oltre la linea di contatto l'indice di esposizione cresce: più in fretta se un goniometro avversario attivo è vicino, più piano di notte e con poca visibilità. Sul lato proprio cala. Al 100 % il drone madre è perso: se l'FPV è ancora nel vano viene rilasciato d'emergenza, e in ogni caso il video cade su «nessun segnale». La scheda «drone» mostra esposizione e tempo stimato alla perdita.</div>
+</section>
+
+<section style="font-size:8.6pt; line-height:1.3">
+<h2>8. Colpire un bersaglio: sgancio, picchiata, analisi del colpo</h2>
+<p>Mezzi, apparati ed edifici sono divisi in parti: un colpo è calcolato parte per parte e spiegato in un riquadro. I numeri sono unità di gioco; le persone non hanno parti.</p>
+
+<h3>Due modi di colpire</h3>
+<table class="tight">
+<tr><th style="width:22%">Modo</th><th>Come si fa</th><th style="width:32%">Pro e contro</th></tr>
+<tr><td><b>Sgancio dall'alto</b></td><td>Carico a bordo, spoletta armata. Passa alla telecamera ventrale (<span class="k">V</span>): la croce segna la verticale sotto il drone. Da fermo, sgancia con il bersaglio sotto la croce; in movimento il carico prosegue con la velocità del drone e cade più avanti.</td><td>Il drone torna a casa. Da 20 m il carico cade in 2 s, da 120 m in 5 s.</td></tr>
+<tr><td><b>Picchiata</b></td><td>Carico da sgancio a bordo, spoletta armata, telecamera di volo: tieni il bersaglio inquadrato fino all'urto. Conta l'urto a più di 8 m/s.</td><td>Si sceglie il punto e l'angolo d'arrivo. Il drone è perso.</td></tr>
+<tr><td><b>Attacco con la carica d'urto</b></td><td>Monta a terra la <b>carica d'urto</b> (<span class="k">L</span> due volte): è fissa, non si sgancia. In volo arma l'innesco (<span class="k">F</span> o Back + Start). Sotto il mirino leggi lo stato: «sicura di distanza» finché sei a meno di 150 m dal decollo o dal rilascio, poi «innesco armato» con distanza, secondi e velocità di ciò che sta sulla traiettoria. La carica agisce al primo contatto se arrivi <b>di muso</b>, cioè andando dove guarda la telecamera (entro 60°), a più di 8 m/s: tieni il bersaglio nel mirino. Di lato, troppo piano o in sicura è solo uno schianto.</td><td>Il colpo entra dove tocchi e prosegue lungo la direzione d'arrivo. Il drone è <b>impiegato</b> (non conta come perdita) e il video cade all'urto: resta l'analisi del colpo.</td></tr>
+</table>
+
+<h3>Come viene calcolato il colpo</h3>
+<ol style="margin-bottom:1mm">
+<li><b>Percorso.</b> Il colpo attraversa le parti nell'ordine in cui le incontra, dalla carrozzeria agli organi interni.</li>
+<li><b>Protezione e angolo.</b> Quattro classi: telo o vetro, lamiera o tegole, struttura robusta o muratura, blocco pieno o cemento armato. Di striscio la stessa parete resiste di più; oltre 68° una parte robusta devia il colpo.</li>
+<li><b>Spinta che cala.</b> Più veloce è l'impatto, più spinta ha il colpo; ogni parte superata ne toglie. Quando non basta più, il colpo si ferma lì. Dopo l'ultima parte superata percorre al più 2,5 m.</li>
+<li><b>Effetto d'area.</b> Dove il colpo si ferma, entro 3,5 m: danno che cala con la distanza, ridotto dalla protezione e dalle parti che stanno in mezzo. I danni restano: un secondo colpo parte da lì.</li>
+</ol>
+
+<h3>Conseguenze</h3>
+<table class="tight">
+<tr><th style="width:30%">Che cosa cede</th><th>Conseguenza</th></tr>
+<tr><td>Motore, trasmissione, posto di guida, o metà delle ruote</td><td>Mezzo <b>immobilizzato</b>: resta dov'è.</td></tr>
+<tr><td>Tutte le parti di energia o di funzione di un apparato</td><td>Apparato <b>fuori servizio</b>: un disturbatore smette di disturbare, un goniometro di ascoltare.</td></tr>
+<tr><td>Serbatoio forato o distrutto</td><td><b>Incendio</b> in un caso su quattro (più di uno su due se distrutto): il mezzo brucia tutto, è <b>neutralizzato</b>.</td></tr>
+<tr><td>Tetto, muro o solaio di un edificio</td><td>Edificio <b>gravemente danneggiato</b>: di solito perde il tetto.</td></tr>
+<tr><td>Parte portante, o metà dei muri</td><td><b>Crollo</b>. Col carico leggero servono decine di colpi: il cemento armato non cede mai.</td></tr>
+</table>
+
+<table style="margin:0"><tr><td style="width:46%; border:none; padding:0 4mm 0 0">
+<h3 style="break-after:auto; margin-top:2mm">Il riquadro di analisi</h3>
+<p>Per una ventina di secondi, in basso a destra: il bersaglio in trasparenza (assonometria, di lato, dall'alto), la traiettoria e la sfera dell'effetto d'area. Le parti si colorano nell'ordine in cui sono raggiunte (bianco intatta, giallo danneggiata, rosso fuori uso), con un numero che rimanda al referto: che cosa è successo a ogni parte e quanta struttura le resta.</p>
+
+</td><td style="border:none; padding:0">
+<h3 style="break-after:auto; margin-top:2mm">Punti e regole d'ingaggio</h3>
+<table class="num tight">
+<tr><th style="width:66%">Esito</th><th>Punti</th></tr>
+<tr><td>Carico dentro la zona di un ingaggio accettato</td><td>premio del compito</td></tr>
+<tr><td>In più, mezzo o apparato di Kestria: danneggiato, fermo o fuori servizio, neutralizzato</td><td>+15, +40, +80</td></tr>
+<tr><td>In più, struttura danneggiata, gravemente danneggiata, crollata</td><td>+5, +15, +30</td></tr>
+<tr><td>Carico fuori zona; sgancio senza ingaggio accettato</td><td>−100; −200</td></tr>
+<tr><td>Colpito un mezzo civile, degli osservatori o dell'Unione, o un luogo di culto</td><td>−300, ovunque</td></tr>
+</table>
+</td></tr></table>
+
+</section>
+
+<section>
+<h2>9. Menu, profili, impostazioni, statistiche</h2>
+<p>Se il gioco parte senza opzioni di prova si apre il <b>menu principale</b>. In volo il <b>menu di pausa</b> si apre con <span class="k">Esc</span> o con un tocco breve di Start sul pad: mentre un menu è aperto il mondo non avanza, il volo è fermo e il drone tace.</p>
+<table>
+<tr><th style="width:30%">Nei menu</th><th>Tastiera</th><th>Pad</th></tr>
+<tr><td>Scegliere una voce</td><td>frecce su e giù</td><td>croce direzionale</td></tr>
+<tr><td>Cambiare un valore, o la categoria</td><td>frecce sinistra e destra</td><td>croce, oppure LB e RB</td></tr>
+<tr><td>Confermare</td><td><span class="k">Invio</span></td><td>A</td></tr>
+<tr><td>Tornare indietro</td><td><span class="k">Esc</span></td><td>B</td></tr>
+<tr><td>Scorrere un elenco lungo</td><td>su e giù, <span class="k">Pag↑</span> <span class="k">Pag↓</span></td><td>croce</td></tr>
+</table>
+<h3>Le voci</h3>
+<table>
+<tr><th style="width:24%">Voce</th><th>Che cosa fa</th></tr>
+<tr><td><b>Vola</b></td><td>Riprende la campagna del profilo, o ne comincia una con le regolazioni normali.</td></tr>
+<tr><td><b>Volo libero</b></td><td>Una sessione fuori dalla campagna, nello stesso mondo: scegli ora, drone, carico, danni e, per l'addestramento, il <b>percorso a porte</b> (otto porte da passare in ordine: quella accesa è la prossima, in alto leggi giro e tempi). La campagna non viene toccata; la carriera conta, salvo aiuti. «Vola» riporta alla campagna.</td></tr>
+<tr><td><b>Nuova campagna</b></td><td>Regolazioni fissate all'inizio: preset (addestramento, normale, realistico), seme del mondo, scala del tempo, danni del drone, sicura di distanza della carica d'urto, severità delle regole d'ingaggio. Senza danni è un aiuto: la campagna non conta per la carriera. La campagna in corso non viene cancellata: finisce in <span class="k">campagne_precedenti</span> nella cartella del profilo.</td></tr>
+<tr><td><b>Profili</b></td><td>Ogni profilo ha la sua carriera, le sue impostazioni e i suoi salvataggi. <span class="k">Invio</span> lo sceglie per la prossima partita (serve riavviare), <span class="k">N</span> ne crea uno, <span class="k">C</span> lo copia, <span class="k">R</span> lo rinomina, <span class="k">Canc</span> due volte lo mette nel cestino (non lo cancella). Il profilo in uso non si rinomina né si cestina.</td></tr>
+<tr><td><b>Statistiche</b></td><td>Una categoria per volta, con la ripartizione e il primato della statistica scelta. <span class="k">Tab</span> o Y cambia l'ambito (carriera, campagna, sessione, missione, sortita); <span class="k">E</span> esporta la carriera.</td></tr>
+<tr><td><b>Statistiche globali</b></td><td>Lo stato della campagna (convogli, formazioni, fronte, relitti) e il confronto fra i profili di questo computer.</td></tr>
+<tr><td><b>Achievements</b></td><td>Per categoria: quelli sbloccati, i punti, l'avanzamento. Quelli nascosti restano «???» finché non si sbloccano. I punti fanno salire di grado.</td></tr>
+<tr><td><b>Ultima sortita</b> (pausa)</td><td>Ciò che è successo dall'armamento al disarmo o alla perdita del drone, e ciò che si è sbloccato.</td></tr>
+<tr><td><b>Impostazioni</b></td><td>Audio (volume generale e per gruppo: drone, ambiente, scoppi, avvisi; ascolto a bordo o realistico), comandi (modo degli stick, zona morta, curva: valgono da disarmati), video (campo visivo, scossa agli scoppi, lampi attenuati, grandezza dei testi dei menu), grafica (qualità, scala della risoluzione, sincronia verticale, limite dei fotogrammi, finestra o schermo intero: si applica uscendo dalla schermata). <span class="k">Canc</span> due volte riporta tutto ai valori predefiniti.</td></tr>
+<tr><td><b>Comandi</b></td><td>La schermata dei comandi (dalla tastiera anche <span class="k">H</span>).</td></tr>
+</table>
+<div class="box"><b>Che cosa conta per la carriera.</b> Un colpo conta solo se è a segno dentro una zona autorizzata: una violazione delle regole d'ingaggio non entra fra i colpi e non sblocca nulla. Un drone impiegato in un attacco con la carica d'urto non è una perdita, ma non vale nemmeno come drone rientrato. Con un aiuto attivo (drone senza danni) la sortita va in un archivio a parte. Le partite avviate con opzioni di prova non toccano il profilo.</div>
+<p class="small">Menu, armamento, sgancio e attacco sono stati provati con tasti simulati, non ancora con un pad vero né mirando a un bersaglio.</p>
+</section>
+
+<section>
+<h2>10. Avvio del gioco e problemi comuni</h2>
+<h3>Avvio</h3>
+<p>Dalla cartella del progetto: <span class="k">tools/ue/run_game.sh -MelMondoNuovo</span>. L'elenco completo delle opzioni si ottiene con <span class="k">tools/ue/run_game.sh --opzioni</span>.</p>
+<table>
+<tr><th style="width:36%">Opzione</th><th>Effetto</th></tr>
+<tr><td><span class="k">-MelMondoNuovo</span></td><td>Mondo nuovo, senza caricare né salvare.</td></tr>
+<tr><td><span class="k">-MelDrone=F</span></td><td>Vespra-F in fibra ottica.</td></tr>
+<tr><td><span class="k">-MelVideo=digitale</span></td><td>Video digitale con OSD in alta definizione.</td></tr>
+<tr><td><span class="k">-MelVtx=25|200|600</span></td><td>Potenza video alla partenza, in mW.</td></tr>
+<tr><td><span class="k">-MelRipetitore=1|2|3</span></td><td>Celvo-A, Torvi-R oppure Albatra-M.</td></tr>
+<tr><td><span class="k">-MelOra=21</span> · <span class="k">-MelGiorni=3</span></td><td>Parte a un'altra ora o in un altro giorno (non salva).</td></tr>
+<tr><td><span class="k">-MelStartAlt=120</span></td><td>Parte già in volo a quella quota, con i comandi automatici.</td></tr>
+<tr><td><span class="k">-MelAudio=realistico</span></td><td>Il drone si sente solo vicino alla stazione (senza: come a bordo).</td></tr>
+<tr><td><span class="k">-MelVolume=0.5</span> · <span class="k">-MelSenzaAudio</span></td><td>Volume generale da 0 a 2; oppure nessun audio.</td></tr>
+<tr><td><span class="k">-MelComandi</span></td><td>Apre la schermata dei comandi all'avvio.</td></tr>
+<tr><td><span class="k">-MelProfilo=Nome</span></td><td>Usa quel profilo per questa partita.</td></tr>
+<tr><td><span class="k">-MelMenu</span></td><td>Apre il menu principale anche con altre opzioni di prova.</td></tr>
+</table>
+
+<h3>Problemi comuni</h3>
+<table>
+<tr><th style="width:36%">Sintomo</th><th>Causa e rimedio</th></tr>
+<tr><td>Il riquadro dice «Pad: nessun segnale»</td><td>Muovi una levetta: il pad risulta visto al primo movimento. Se resta così, collega il pad <b>prima</b> di avviare il gioco e controlla che la finestra del gioco abbia il fuoco (un clic dentro).</td></tr>
+<tr><td>Il gas resta su [NO]</td><td>La levetta non è a fondo corsa: il valore accanto deve scendere sotto −0,80. Spingila dritta in giù, non in diagonale.</td></tr>
+<tr><td>Il grilletto arriva a [SI] ma non arma</td><td>Manca il gas in basso nello stesso momento, oppure il drone è inclinato oltre 25° (capovolto: raddrizzalo).</td></tr>
+<tr><td>Armato, ma non decolla</td><td>La frizione non è innestata: porta la levetta sinistra sopra il centro.</td></tr>
+<tr><td>Si è disarmato in volo</td><td>Il grilletto sinistro da armati disarma subito: tienilo lontano dal dito in volo.</td></tr>
+<tr><td>Le levette non rispondono in volo</td><td>La stazione di terra è aperta: chiudila con <span class="k">M</span> o col clic della levetta destra. Oppure il gioco è partito con un'opzione di prova automatica.</td></tr>
+<tr><td>Il drone si livella e scende da solo</td><td>Failsafe: collegamento perso. Sali appena torna il controllo, o avvicinati alla stazione.</td></tr>
+<tr><td>Y non accetta il compito</td><td>In volo Y cambia la modalità: apri la stazione, oppure usa <span class="k">Invio</span>.</td></tr>
+</table>
+
+<h3>Registro</h3>
+<p>Il gioco scrive in <span class="k">game/Melchior/Saved/Logs/Melchior.log</span>; le righe utili cominciano con «Melchior:». Fra queste: «pad visto dal gioco», «comandi del pilota: armato / disarmato», i passaggi di stato del video e l'andamento dei compiti.</p>
+
+<h3>Non ancora verificato a mano</h3>
+<p class="small">Armamento, decollo e volo col pad sono stati provati da un pilota. Il rilascio manuale dal drone madre, il tasto <span class="k">T</span> per saltare il trasferimento e i comandi della stazione dal pad sono stati provati solo con voli automatici o non ancora provati.: se qualcosa non corrisponde a questo documento, vale il comportamento del gioco e il documento va corretto.</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,674 @@
+{
+ "SM_Pino_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.46
+    ],
+    "mezze": [
+     0.02,
+     0.02,
+     0.46
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.8149844664764136
+    ],
+    "mezze": [
+     0.22,
+     0.22,
+     0.18501553352358635
+    ]
+   }
+  ]
+ },
+ "SM_Pino_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.46
+    ],
+    "mezze": [
+     0.02,
+     0.02,
+     0.46
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.8256782373316595
+    ],
+    "mezze": [
+     0.22,
+     0.22,
+     0.17432176266834054
+    ]
+   }
+  ]
+ },
+ "SM_Pino_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.46
+    ],
+    "mezze": [
+     0.02,
+     0.02,
+     0.46
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.7919661419884534
+    ],
+    "mezze": [
+     0.22,
+     0.22,
+     0.2080338580115466
+    ]
+   }
+  ]
+ },
+ "SM_Quercia_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.21312458396947626
+    ],
+    "mezze": [
+     0.04,
+     0.04,
+     0.21312458396947626
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.6881245839694763
+    ],
+    "mezze": [
+     0.42,
+     0.42,
+     0.3118754160305237
+    ]
+   }
+  ]
+ },
+ "SM_Quercia_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.18502875684379994
+    ],
+    "mezze": [
+     0.04,
+     0.04,
+     0.18502875684379994
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.6600287568437999
+    ],
+    "mezze": [
+     0.42,
+     0.42,
+     0.3399712431562001
+    ]
+   }
+  ]
+ },
+ "SM_Quercia_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.17222860426346565
+    ],
+    "mezze": [
+     0.04,
+     0.04,
+     0.17222860426346565
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.6472286042634656
+    ],
+    "mezze": [
+     0.42,
+     0.42,
+     0.3527713957365344
+    ]
+   }
+  ]
+ },
+ "SM_Robinia_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.375
+    ],
+    "mezze": [
+     0.018,
+     0.018,
+     0.375
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.66
+    ],
+    "mezze": [
+     0.17,
+     0.17,
+     0.33999999999999997
+    ]
+   }
+  ]
+ },
+ "SM_Robinia_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.375
+    ],
+    "mezze": [
+     0.018,
+     0.018,
+     0.375
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.66
+    ],
+    "mezze": [
+     0.17,
+     0.17,
+     0.33999999999999997
+    ]
+   }
+  ]
+ },
+ "SM_Robinia_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.375
+    ],
+    "mezze": [
+     0.018,
+     0.018,
+     0.375
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.66
+    ],
+    "mezze": [
+     0.17,
+     0.17,
+     0.33999999999999997
+    ]
+   }
+  ]
+ },
+ "SM_Salice_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.12455771385974937
+    ],
+    "mezze": [
+     0.05,
+     0.05,
+     0.12455771385974937
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.5995577138597493
+    ],
+    "mezze": [
+     0.5,
+     0.5,
+     0.4004422861402506
+    ]
+   }
+  ]
+ },
+ "SM_Salice_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.1624717186659899
+    ],
+    "mezze": [
+     0.05,
+     0.05,
+     0.1624717186659899
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.63747171866599
+    ],
+    "mezze": [
+     0.5,
+     0.5,
+     0.3625282813340101
+    ]
+   }
+  ]
+ },
+ "SM_Salice_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.11881223859683973
+    ],
+    "mezze": [
+     0.05,
+     0.05,
+     0.11881223859683973
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.5938122385968397
+    ],
+    "mezze": [
+     0.5,
+     0.5,
+     0.40618776140316026
+    ]
+   }
+  ]
+ },
+ "SM_Pioppo_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.225
+    ],
+    "mezze": [
+     0.03,
+     0.03,
+     0.225
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.65
+    ],
+    "mezze": [
+     0.22,
+     0.22,
+     0.35
+    ]
+   }
+  ]
+ },
+ "SM_Pioppo_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.225
+    ],
+    "mezze": [
+     0.03,
+     0.03,
+     0.225
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.65
+    ],
+    "mezze": [
+     0.22,
+     0.22,
+     0.35
+    ]
+   }
+  ]
+ },
+ "SM_Pioppo_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.225
+    ],
+    "mezze": [
+     0.03,
+     0.03,
+     0.225
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.65
+    ],
+    "mezze": [
+     0.22,
+     0.22,
+     0.35
+    ]
+   }
+  ]
+ },
+ "SM_Betulla_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.25
+    ],
+    "mezze": [
+     0.016,
+     0.016,
+     0.25
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.69
+    ],
+    "mezze": [
+     0.17,
+     0.17,
+     0.31
+    ]
+   }
+  ]
+ },
+ "SM_Betulla_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.25
+    ],
+    "mezze": [
+     0.016,
+     0.016,
+     0.25
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.69
+    ],
+    "mezze": [
+     0.17,
+     0.17,
+     0.31
+    ]
+   }
+  ]
+ },
+ "SM_Betulla_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.25
+    ],
+    "mezze": [
+     0.016,
+     0.016,
+     0.25
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.69
+    ],
+    "mezze": [
+     0.17,
+     0.17,
+     0.31
+    ]
+   }
+  ]
+ },
+ "SM_Frassino_0": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.25
+    ],
+    "mezze": [
+     0.028,
+     0.028,
+     0.25
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.7
+    ],
+    "mezze": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   }
+  ]
+ },
+ "SM_Frassino_1": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.25
+    ],
+    "mezze": [
+     0.028,
+     0.028,
+     0.25
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.7
+    ],
+    "mezze": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   }
+  ]
+ },
+ "SM_Frassino_2": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0,
+     0,
+     0.25
+    ],
+    "mezze": [
+     0.028,
+     0.028,
+     0.25
+    ]
+   },
+   {
+    "forma": "cono",
+    "materiale": "fogliame",
+    "centro": [
+     0,
+     0,
+     0.7
+    ],
+    "mezze": [
+     0.3,
+     0.3,
+     0.3
+    ]
+   }
+  ]
+ }
+}

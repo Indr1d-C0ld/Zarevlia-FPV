@@ -1,0 +1,33 @@
+# Materiale di studio locale e dati derivati: mai nel repository
+re/
+design/achievements/termini_reali.py
+pre_assets/
+data/
+# Build
+build/
+**/build/
+**/build-*/
+__pycache__/
+*.pyc
+game/Melchior/Binaries/
+game/Melchior/Intermediate/
+game/Melchior/Saved/
+game/Melchior/DerivedDataCache/
+game/Melchior/.vscode/
+game/Melchior/*.code-workspace
+game/Melchior/Makefile
+game/Melchior/CMakeLists.txt
+# Mappe dei riquadri di terreno: si rigenerano con tools/terrain e tools/ue/make_tile_map.py
+game/Melchior/Content/Maps/Riquadro_*.umap
+# mappe generate dal terreno (si rigenerano con tools/ue/make_tile_map.py): livello, attori esterni di World Partition e
+# livelli HLOD creati dall'editor
+game/Melchior/Content/Maps/Zarevlia*.uasset
+game/Melchior/Content/Maps/Zarevlia.umap
+game/Melchior/Content/__ExternalActors__/Maps/Zarevlia/
+game/Melchior/Content/__ExternalObjects__/Maps/Zarevlia/
+# texture delle colture e istanze del materiale del terreno, una per mappa (generate con la mappa)
+game/Melchior/Content/Terreno/Mappe/
+game/Melchior/Content/Terreno/Materiali/MI_Terreno_*.uasset
+# Dati del nucleo del mondo: piccoli, nostri, servono al gioco
+!world/data/
+design/audio/*.wav

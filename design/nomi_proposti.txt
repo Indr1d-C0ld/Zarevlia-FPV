@@ -1,0 +1,92 @@
+Albatra-M
+Albatra-R
+Altipiano di Sarrova
+Arcspire
+Arlen Mk4
+Arvenna
+Ashmere Defense
+Aubrenne
+Aurel-I
+Bosco di Ulmeria
+Brask-A
+Brask-AP
+Brevia
+Calabra-B10
+Calabra-B7
+Caldaven
+Calden 8x8
+Celdra Power
+Cobrin Mk2
+Corvane Group
+Corvell-L
+Dunnel
+Esercito dell'Unione
+Faville
+Ferrin Mk1
+Ferrolume
+Forze di Difesa Kestriane
+Garrow-E
+Garrow-L
+Grauk-A
+Grauk-AM
+Grauk-AMG
+Grauk-B
+Gruppo Sistemi Senza Pilota Melchior
+Hagra-C
+Halvark-C
+Halvo Dynamics
+Hessar-B
+Hessmar
+Isola Farola
+Kaldun
+Kessenbar
+Kestria
+Kivra-LM
+Lirra
+Lissemont
+Lumeral 155
+Mavella
+Missione di Osservazione Interregionale
+Morvek-A
+Mulvar-T
+Narka
+Notturna
+Okkar-E
+Okkar-R
+Ondalink
+Orrin-K
+Orrin-M
+Ostelle
+Patto Occidentale di Mutua Difesa
+Pelna-D
+Pira-L
+Poligono di Caldarena
+Sellis
+Seltra 6x6
+Seren-R
+Skarra
+Skell
+Sordak-D
+Sordak-P
+Sordak-V
+Sorrin
+Spekk-R
+Spekk-T
+Tarrow
+Tarvel 4x4
+Tessaline
+Tessk-B
+Torvak
+Torvan-C
+Unione Varkandese
+Valdren Mk2
+Varkand
+Ventrix-I
+Vescara
+Vesk-S
+Vesk-T
+Vespra-10
+Vespra-7
+Vespra-F
+Vorag-A
+Vrenna

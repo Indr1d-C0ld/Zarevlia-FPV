@@ -1,0 +1,31 @@
+id,livello,nome_it,nome_en,punti_minimi
+Grado.01,1,Recluta operatore I,Operator Recruit I,0
+Grado.02,2,Recluta operatore II,Operator Recruit II,25
+Grado.03,3,Recluta operatore III,Operator Recruit III,80
+Grado.04,4,Allievo operatore I,Operator Trainee I,170
+Grado.05,5,Allievo operatore II,Operator Trainee II,285
+Grado.06,6,Allievo operatore III,Operator Trainee III,425
+Grado.07,7,Operatore I,Operator I,585
+Grado.08,8,Operatore II,Operator II,775
+Grado.09,9,Operatore III,Operator III,985
+Grado.10,10,Operatore scelto I,Senior Operator I,1215
+Grado.11,11,Operatore scelto II,Senior Operator II,1470
+Grado.12,12,Operatore scelto III,Senior Operator III,1745
+Grado.13,13,Pilota d'attacco I,Strike Pilot I,2045
+Grado.14,14,Pilota d'attacco II,Strike Pilot II,2360
+Grado.15,15,Pilota d'attacco III,Strike Pilot III,2695
+Grado.16,16,Capo equipaggio I,Crew Chief I,3050
+Grado.17,17,Capo equipaggio II,Crew Chief II,3430
+Grado.18,18,Capo equipaggio III,Crew Chief III,3825
+Grado.19,19,Capo squadra I,Team Leader I,4240
+Grado.20,20,Capo squadra II,Team Leader II,4670
+Grado.21,21,Capo squadra III,Team Leader III,5125
+Grado.22,22,Istruttore I,Instructor I,5595
+Grado.23,23,Istruttore II,Instructor II,6080
+Grado.24,24,Istruttore III,Instructor III,6590
+Grado.25,25,Comandante di sezione I,Section Commander I,7115
+Grado.26,26,Comandante di sezione II,Section Commander II,7655
+Grado.27,27,Comandante di sezione III,Section Commander III,8215
+Grado.28,28,Maestro operatore I,Master Operator I,8795
+Grado.29,29,Maestro operatore II,Master Operator II,9390
+Grado.30,30,Maestro operatore III,Master Operator III,10000

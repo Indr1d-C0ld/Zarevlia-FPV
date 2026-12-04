@@ -1,0 +1,37 @@
+id,gruppo,tipo,sorgente,cifre,decimali,segno,prefisso,suffisso,larghezza,nome_it,nome_en
+tensione,Energia,numero,batt_v,2,1,0,BATT,VOLT,0,Tensione del pacco,Pack voltage
+tensione_cella,Energia,numero,batt_v_cella,1,2,0,BATT,VOLT,0,Tensione per cella,Cell voltage
+corrente,Energia,numero,batt_a,3,1,0,,AMP,0,Corrente,Current
+mah,Energia,numero,mah,4,0,0,,MAH,0,Carica consumata,Consumed charge
+potenza,Energia,numero,potenza_w,4,0,0,,WATT,0,Potenza,Power
+efficienza,Energia,numero,efficienza,4,0,0,,MAHKM,0,Efficienza,Efficiency
+autonomia,Energia,tempo,autonomia_s,0,0,0,CLOCK,,0,Autonomia stimata,Estimated endurance
+temp_batteria,Energia,numero,batt_temp,2,0,1,BATT,CELSIUS,0,Temperatura della batteria,Battery temperature
+modalita,Volo,testo,modalita,0,0,0,,,6,Modalità di volo,Flight mode
+tempo_volo,Volo,tempo,tempo_volo,0,0,0,FLYTIME,,0,Tempo di volo,Flight time
+gas,Volo,numero,gas_pct,3,0,0,THR,,0,Gas,Throttle
+quota,Volo,numero,quota,4,0,1,ALT,M,0,Quota,Altitude
+vario,Volo,numero,vario,2,1,1,VARIO,MS,0,Variometro,Vertical speed
+velocita,Volo,numero,velocita_kmh,3,0,0,,KMH,0,Velocità al suolo,Ground speed
+casa,Navigazione,freccia_casa,casa_distanza,4,0,0,,M,0,Direzione e distanza di casa,Home direction and distance
+prua,Navigazione,numero,prua,3,0,0,HEADING,DEG,0,Prua,Heading
+bussola,Navigazione,bussola,prua,0,0,0,,,9,Bussola,Compass tape
+satelliti,Navigazione,numero,satelliti,2,0,0,SAT,,0,Satelliti,Satellites
+coordinate,Navigazione,testo,coord_zrv,0,0,0,,,19,Coordinate ZRV,ZRV grid position
+rssi,Collegamento,numero,rssi_dbm,3,0,1,RSSI,DBM,0,Potenza ricevuta,Received power
+lq,Collegamento,numero,lq,3,0,0,LQ,PCT,0,Qualità del collegamento,Link quality
+snr,Collegamento,numero,snr,2,0,1,SNR,DB,0,Rapporto segnale/rumore,Signal-to-noise ratio
+vtx,Collegamento,numero,vtx_mw,4,0,0,VTX,MW,0,Potenza del VTX,VTX power
+temp_vtx,Collegamento,numero,vtx_temp,3,0,0,VTX,CELSIUS,0,Temperatura del VTX,VTX temperature
+canale,Collegamento,testo,canale,0,0,0,,,6,Canale video,Video channel
+ripetitore,Collegamento,testo,ripetitore,0,0,0,,,12,Ripetitore,Relay
+fibra_rimasta,Fibra,numero,fibra_rimasta_km,2,2,0,FIBER,KM,0,Fibra rimasta,Fiber left
+fibra_tensione,Fibra,barra,fibra_tensione_frac,0,0,0,FIBER,,6,Tensione della fibra,Fiber tension
+spoletta,Carico,testo,spoletta,0,0,0,,,6,Spoletta,Fuze
+temp_motori,Motori,numero,motori_temp_max,3,0,0,MOTOR,CELSIUS,0,Temperatura dei motori,Motor temperature
+telecamera,Telecamera,testo,telecamera,0,0,0,,,7,Modalità della telecamera,Camera mode
+orizzonte,Assetto,orizzonte,,0,0,0,,,9,Orizzonte artificiale,Artificial horizon
+barre_laterali,Assetto,barre_laterali,,0,0,0,,,15,Barre laterali,Sidebars
+mirino,Mirino,mirino,,0,0,0,,,3,Mirino,Crosshair
+inclinazione_camera,Mirino,inclinazione_camera,inclinazione_camera_deg,0,0,0,,,1,Riferimento dell'inclinazione,Camera tilt reference
+avvisi,Avvisi,avvisi,,0,0,0,,,22,Avvisi,Warnings

@@ -1,0 +1,13 @@
+nome,parte,ruolo,fonte,munizioni,carburante,ricambi,batterie,droni,consumo_munizioni,consumo_carburante,consumo_ricambi,consumo_batterie,consumo_droni
+Hesmovo,U,nodo,esterno,900,700,200,4000,400,0,6,0,0,0
+Kosogino,U,deposito,Hesmovo,300,200,60,1200,120,2,3,0.5,0,0
+Torvinsk,U,base,Hesmovo,120,120,40,400,40,3,4,1,20,2
+Gledninsk,U,campo_droni,Hesmovo,20,40,30,1500,180,0.5,2,1.5,140,16
+Bervlivka,U,posizione,Kosogino,60,20,10,200,20,6,2,0.5,25,3
+Yavalivtsi,U,posizione,Kosogino,60,20,10,200,20,6,2,0.5,25,3
+Lavryshopil,K,nodo,esterno,700,600,180,3000,300,0,5,0,0,0
+Nyvalivka,K,deposito,Lavryshopil,220,160,50,900,90,2,3,0.5,0,0
+Krutylove,K,base,Lavryshopil,100,90,30,400,40,3,3,1,25,3
+Zhytanivka,K,base,Lavryshopil,80,70,20,300,30,2,2,0.5,15,2
+Kozharets,K,posizione,Lavryshopil,90,40,15,300,30,7,3,0.7,35,4
+Mokrynivka,K,posizione,Lavryshopil,70,30,10,250,25,6,2,0.5,30,3

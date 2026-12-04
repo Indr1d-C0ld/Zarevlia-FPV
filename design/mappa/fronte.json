@@ -1,0 +1,531 @@
+{
+ "nota": "Coordinate in km della mappa di Zarevlia (x verso est, y verso nord, 0–32). Approvato: design/07_fronte_e_insediamenti.md",
+ "linea_contatto": [
+  [
+   22.0,
+   32
+  ],
+  [
+   21.9,
+   28
+  ],
+  [
+   21.6,
+   24
+  ],
+  [
+   22.3,
+   21
+  ],
+  [
+   20.8,
+   18.5
+  ],
+  [
+   19.0,
+   15.5
+  ],
+  [
+   18.3,
+   12.6
+  ],
+  [
+   19.6,
+   10.2
+  ],
+  [
+   22,
+   9.8
+  ],
+  [
+   24.5,
+   10.2
+  ],
+  [
+   27,
+   9.4
+  ],
+  [
+   29.5,
+   9.9
+  ],
+  [
+   32,
+   9.4
+  ]
+ ],
+ "fascia_km": 4,
+ "localita": [
+  {
+   "nome": "Lavryshopil",
+   "nota": "quartieri nord",
+   "x": 4,
+   "y": 1.6,
+   "tipo": "citta",
+   "parte": "K"
+  },
+  {
+   "nome": "Kostenhorod",
+   "x": 27,
+   "y": 7.5,
+   "tipo": "citta",
+   "parte": "F"
+  },
+  {
+   "nome": "Mokrynivka",
+   "x": 30,
+   "y": 3.5,
+   "tipo": "villaggio",
+   "parte": "K"
+  },
+  {
+   "nome": "Kozharets",
+   "x": 18.8,
+   "y": 6.8,
+   "tipo": "villaggio",
+   "parte": "K"
+  },
+  {
+   "nome": "Zhytanivka",
+   "x": 2.2,
+   "y": 12,
+   "tipo": "villaggio",
+   "parte": "K"
+  },
+  {
+   "nome": "Nyvalivka",
+   "x": 8,
+   "y": 15.4,
+   "tipo": "villaggio",
+   "parte": "K"
+  },
+  {
+   "nome": "Krutylove",
+   "x": 10,
+   "y": 25.5,
+   "tipo": "villaggio",
+   "parte": "K"
+  },
+  {
+   "nome": "Hlyboryne",
+   "x": 16,
+   "y": 17,
+   "tipo": "villaggio",
+   "parte": "F"
+  },
+  {
+   "nome": "Zvenyhivtsi",
+   "x": 18,
+   "y": 27.5,
+   "tipo": "villaggio",
+   "parte": "F"
+  },
+  {
+   "nome": "Tavolivka",
+   "x": 19.5,
+   "y": 22.5,
+   "tipo": "villaggio",
+   "parte": "F"
+  },
+  {
+   "nome": "Ryzhanyne",
+   "nota": "abbandonato",
+   "x": 18.3,
+   "y": 12.6,
+   "tipo": "villaggio",
+   "parte": "F"
+  },
+  {
+   "nome": "Dovzhanyn",
+   "x": 22.7,
+   "y": 20.6,
+   "tipo": "nodo",
+   "parte": "F"
+  },
+  {
+   "nome": "Bervlivka",
+   "x": 24,
+   "y": 24,
+   "tipo": "villaggio",
+   "parte": "U"
+  },
+  {
+   "nome": "Yavalivtsi",
+   "x": 21.6,
+   "y": 16.3,
+   "tipo": "villaggio",
+   "parte": "U"
+  },
+  {
+   "nome": "Hesmovo",
+   "nota": "nodo ferroviario",
+   "x": 29.5,
+   "y": 22,
+   "tipo": "base",
+   "parte": "U"
+  },
+  {
+   "nome": "Torvinsk",
+   "nota": "base",
+   "x": 28.5,
+   "y": 28,
+   "tipo": "base",
+   "parte": "U"
+  },
+  {
+   "nome": "Gledninsk",
+   "nota": "campo droni",
+   "x": 30,
+   "y": 15.5,
+   "tipo": "base",
+   "parte": "U"
+  },
+  {
+   "nome": "Kosogino",
+   "nota": "deposito",
+   "x": 26.5,
+   "y": 13.5,
+   "tipo": "base",
+   "parte": "U"
+  }
+ ],
+ "strade": [
+  {
+   "principale": true,
+   "punti": [
+    [
+     4,
+     1.6
+    ],
+    [
+     2.2,
+     12
+    ],
+    [
+     8,
+     15.4
+    ],
+    [
+     16,
+     17
+    ],
+    [
+     19.5,
+     22.5
+    ],
+    [
+     22.7,
+     20.6
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     29.5,
+     22
+    ],
+    [
+     32,
+     23
+    ]
+   ]
+  },
+  {
+   "principale": true,
+   "punti": [
+    [
+     4,
+     1.6
+    ],
+    [
+     18.8,
+     6.8
+    ],
+    [
+     27,
+     7.5
+    ],
+    [
+     30,
+     3.5
+    ],
+    [
+     32,
+     2
+    ]
+   ]
+  },
+  {
+   "principale": true,
+   "punti": [
+    [
+     8,
+     15.4
+    ],
+    [
+     10,
+     25.5
+    ],
+    [
+     12,
+     32
+    ]
+   ]
+  },
+  {
+   "principale": true,
+   "punti": [
+    [
+     10,
+     25.5
+    ],
+    [
+     18,
+     27.5
+    ],
+    [
+     19.5,
+     22.5
+    ]
+   ]
+  },
+  {
+   "principale": true,
+   "punti": [
+    [
+     16,
+     17
+    ],
+    [
+     18.3,
+     12.6
+    ],
+    [
+     21.6,
+     16.3
+    ],
+    [
+     26.5,
+     13.5
+    ],
+    [
+     30,
+     15.5
+    ],
+    [
+     32,
+     16
+    ]
+   ]
+  },
+  {
+   "principale": true,
+   "punti": [
+    [
+     29.5,
+     22
+    ],
+    [
+     28.5,
+     28
+    ],
+    [
+     30,
+     32
+    ]
+   ]
+  },
+  {
+   "principale": false,
+   "punti": [
+    [
+     26.5,
+     13.5
+    ],
+    [
+     27,
+     7.5
+    ]
+   ]
+  },
+  {
+   "principale": false,
+   "punti": [
+    [
+     2.2,
+     12
+    ],
+    [
+     0,
+     13
+    ]
+   ]
+  },
+  {
+   "principale": false,
+   "punti": [
+    [
+     10,
+     25.5
+    ],
+    [
+     0,
+     24.5
+    ]
+   ]
+  },
+  {
+   "principale": false,
+   "punti": [
+    [
+     24,
+     24
+    ],
+    [
+     21.6,
+     16.3
+    ]
+   ]
+  }
+ ],
+ "ferrovie": [
+  {
+   "nota": "linea d'anteguerra, interrotta a Dovzhanyn",
+   "punti": [
+    [
+     4,
+     1.6
+    ],
+    [
+     8,
+     15.4
+    ],
+    [
+     16,
+     17.6
+    ],
+    [
+     19.5,
+     22.5
+    ],
+    [
+     22.63,
+     20.12
+    ],
+    [
+     23.05,
+     20.42
+    ],
+    [
+     26,
+     22.5
+    ],
+    [
+     29.5,
+     22
+    ],
+    [
+     32,
+     20
+    ]
+   ]
+  },
+  {
+   "punti": [
+    [
+     8,
+     15.4
+    ],
+    [
+     10,
+     25.5
+    ],
+    [
+     11,
+     32
+    ]
+   ]
+  },
+  {
+   "punti": [
+    [
+     29.5,
+     22
+    ],
+    [
+     28.5,
+     28
+    ],
+    [
+     29.5,
+     32
+    ]
+   ]
+  }
+ ],
+ "ponti": [
+  {
+   "x": 22.7,
+   "y": 20.6,
+   "nota": "diga e ponte stradale (danneggiati)"
+  },
+  {
+   "x": 22.85,
+   "y": 20.27,
+   "nota": "ponte ferroviario, 350 m a valle (danneggiato)"
+  },
+  {
+   "x": 18.4,
+   "y": 12.9,
+   "nota": "ponte distrutto"
+  },
+  {
+   "x": 12.6,
+   "y": 3.4,
+   "nota": "ponte intatto, retrovie di Kestria"
+  }
+ ],
+ "etichette": [
+  [
+   "KESTRIA",
+   3,
+   29.5
+  ],
+  [
+   "UNIONE",
+   27.0,
+   31.0
+  ],
+  [
+   "terra di nessuno",
+   13.2,
+   10.6
+  ],
+  [
+   "Severlyna",
+   20.3,
+   30.2
+  ],
+  [
+   "Kalytytsia",
+   3.6,
+   13.6
+  ],
+  [
+   "forre di Chervlka",
+   3,
+   7.8
+  ],
+  [
+   "bacino minerario",
+   25.3,
+   6.0
+  ],
+  [
+   "testa di ponte di Kestria",
+   19.0,
+   5.2
+  ]
+ ]
+}

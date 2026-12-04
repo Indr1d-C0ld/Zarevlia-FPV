@@ -1,0 +1,16 @@
+id,priorita,testo_it,testo_en,condizione,lampeggia,fisso,tenuta_s
+rientro,1,RIENTRO,RETURNING,failsafe>=2 & failsafe_soccorso>=1,1,0,0
+atterraggio,1,ATTERRAGGIO,LANDING,failsafe>=2 & failsafe_soccorso<1,1,0,0
+failsafe,1,FAILSAFE,FAILSAFE,failsafe>=1,1,0,0
+batteria_critica,2,BATTERIA CRITICA,BATTERY CRITICAL,batt_v_cella<=v_critica | brownout>=1,1,0,2
+fibra_interrotta,3,FIBRA INTERROTTA,FIBER BROKEN,fibra_interrotta>=1,1,0,0
+segnale_basso,3,SEGNALE BASSO,LOW SIGNAL,lq<50,1,0,1
+disturbo,4,DISTURBO,INTERFERENCE,disturbo>=1,1,0,2
+carico_armato,5,CARICO ARMATO,PAYLOAD ARMED,spoletta_armata>=1,0,1,0
+batteria_bassa,6,BATTERIA BASSA,BATTERY LOW,batt_v_cella<=v_riserva,1,0,3
+gps_perso,7,GPS PERSO,GPS LOST,gps_fix<1 & gps_atteso>=1,1,0,0
+gps_incoerente,7,GPS INCOERENTE,GPS INCONSISTENT,gps_scarto>=gps_scarto_max,1,0,5
+vtx_caldo,8,VTX CALDO,VTX HOT,vtx_riduzione>=1,1,0,2
+motore_caldo,8,MOTORE CALDO,MOTOR HOT,motori_temp_max>=t_motore_max | limitatore>=1,1,0,2
+vibrazioni,9,VIBRAZIONI,VIBRATION,vibrazioni>=soglia_vibrazioni,1,0,3
+fibra_poca,10,FIBRA 10%,FIBER 10%,fibra_presente>=1 & fibra_rimasta_frac<=0.1,1,0,0

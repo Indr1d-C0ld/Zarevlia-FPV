@@ -1,0 +1,440 @@
+OK	Zarevlivka	zarevlvka
+OK	Zarevlyne	zarevlin
+OK	Zarevlivske	zarevlivsk
+OK	Zarevlivtsi	zarevlivci
+OK	Zarevlychi	zarevliCi
+OK	Zarevlany	zarevlani
+OK	Zarevlets	zarevlec
+OK	Zarevlove	zarevlov
+OK	Zarevlyn	zarevlin
+OK	Zarevlopil	zarevlopil
+OK	Zarevlhorod	zarevlhorod
+SCARTATO	Hostylivka	esiste (forma hostilvka)
+SCARTATO	Hostylyne	simile a ['hostiCin', 'hosticin', 'hostinin']
+OK	Hostylivske	hostilivsk
+SCARTATO	Hostylivtsi	simile a ['hostilici']
+SCARTATO	Hostylychi	simile a ['hostilici', 'hostilizi']
+SCARTATO	Hostylany	esiste (forma hostilani)
+SCARTATO	Hostylets	simile a ['hostivec']
+SCARTATO	Hostylove	esiste (forma hostilov)
+SCARTATO	Hostylyn	simile a ['hostiCin', 'hosticin', 'hostinin']
+OK	Hostylopil	hostilopil
+OK	Hostylhorod	hostilhorod
+SCARTATO	Brakhivka	esiste (forma brahvka)
+SCARTATO	Brakhyne	esiste (forma brahin)
+SCARTATO	Brakhivske	simile a ['brahovsk']
+OK	Brakhivtsi	brahivci
+SCARTATO	Brakhychi	esiste (forma brahiCi)
+SCARTATO	Brakhany	simile a ['bahani', 'branani', 'drahani']
+SCARTATO	Brakhets	esiste (forma brahec)
+SCARTATO	Brakhove	esiste (forma brahov)
+SCARTATO	Brakhyn	esiste (forma brahin)
+OK	Brakhopil	brahopil
+OK	Brakhhorod	brahorod
+SCARTATO	Veleshivka	simile a ['vereSvka']
+SCARTATO	Veleshyne	esiste (forma veleSin)
+OK	Veleshivske	veleSivsk
+OK	Veleshivtsi	veleSivci
+OK	Veleshychi	veleSiCi
+SCARTATO	Veleshany	esiste (forma veleSani)
+SCARTATO	Veleshets	simile a ['voleSec']
+SCARTATO	Veleshove	simile a ['beleSov']
+SCARTATO	Veleshyn	esiste (forma veleSin)
+OK	Veleshopil	veleSopil
+OK	Veleshhorod	veleShorod
+SCARTATO	Kostenivka	esiste (forma kostenvka)
+SCARTATO	Kostenyne	simile a ['kostelin']
+OK	Kostenivske	kostenivsk
+OK	Kostenivtsi	kostenivci
+SCARTATO	Kostenychi	esiste (forma kosteniCi)
+OK	Kostenany	kostenani
+SCARTATO	Kostenets	esiste (forma kostenec)
+SCARTATO	Kostenove	esiste (forma kostenov)
+SCARTATO	Kostenyn	simile a ['kostelin']
+OK	Kostenopil	kostenopil
+OK	Kostenhorod	kostenhorod
+SCARTATO	Mezhyrivka	simile a ['meZikvka']
+SCARTATO	Mezhyryne	simile a ['meZiriC']
+OK	Mezhyrivske	meZirivsk
+OK	Mezhyrivtsi	meZirivci
+SCARTATO	Mezhyrychi	esiste (forma meZiriCi)
+OK	Mezhyrany	meZirani
+OK	Mezhyrets	meZirec
+SCARTATO	Mezhyrove	esiste (forma meZirov)
+SCARTATO	Mezhyryn	simile a ['meZiriC']
+OK	Mezhyropil	meZiropil
+OK	Mezhyrhorod	meZirhorod
+OK	Nyvalivka	nivalvka
+OK	Nyvalyne	nivalin
+OK	Nyvalivske	nivalivsk
+OK	Nyvalivtsi	nivalivci
+OK	Nyvalychi	nivaliCi
+OK	Nyvalany	nivalani
+OK	Nyvalets	nivalec
+OK	Nyvalove	nivalov
+OK	Nyvalyn	nivalin
+OK	Nyvalopil	nivalopil
+OK	Nyvalhorod	nivalhorod
+SCARTATO	Orzhivka	esiste (forma oZhvka)
+SCARTATO	Orzhyne	esiste (forma oZhin)
+OK	Orzhivske	oZhivsk
+OK	Orzhivtsi	oZhivci
+OK	Orzhychi	oZhiCi
+SCARTATO	Orzhany	simile a ['ohani']
+SCARTATO	Orzhets	simile a ['koZhec', 'oZec', 'oZhev']
+SCARTATO	Orzhove	esiste (forma oZhov)
+SCARTATO	Orzhyn	esiste (forma oZhin)
+SCARTATO	Orzhopil	simile a ['olhopil']
+SCARTATO	Orzhhorod	simile a ['uZhorod']
+OK	Pervatsivka	pervacvka
+SCARTATO	Pervatsyne	simile a ['prevacin', 'prvacin']
+OK	Pervatsivske	pervacivsk
+OK	Pervatsivtsi	pervacivci
+OK	Pervatsychi	pervaciCi
+OK	Pervatsany	pervacani
+OK	Pervatsets	pervacec
+OK	Pervatsove	pervacov
+SCARTATO	Pervatsyn	simile a ['prevacin', 'prvacin']
+OK	Pervatsopil	pervacopil
+OK	Pervatshorod	pervatSorod
+SCARTATO	Ryzhanivka	esiste (forma riZanvka)
+OK	Ryzhanyne	riZanin
+OK	Ryzhanivske	riZanivsk
+OK	Ryzhanivtsi	riZanivci
+OK	Ryzhanychi	riZaniCi
+OK	Ryzhanany	riZanani
+SCARTATO	Ryzhanets	simile a ['rimanec']
+SCARTATO	Ryzhanove	simile a ['rimanov']
+OK	Ryzhanyn	riZanin
+OK	Ryzhanopil	riZanopil
+OK	Ryzhanhorod	riZanhorod
+SCARTATO	Sokhnivka	esiste (forma sohnvka)
+SCARTATO	Sokhnyne	simile a ['sonin']
+OK	Sokhnivske	sohnivsk
+OK	Sokhnivtsi	sohnivci
+OK	Sokhnychi	sohniCi
+SCARTATO	Sokhnany	simile a ['dohnani', 'sohani']
+SCARTATO	Sokhnets	simile a ['bohnec', 'ohnec', 'solnec']
+SCARTATO	Sokhnove	simile a ['sohno', 'sosnov']
+SCARTATO	Sokhnyn	simile a ['sonin']
+OK	Sokhnopil	sohnopil
+OK	Sokhnhorod	sohnhorod
+OK	Tavolivka	tavolvka
+SCARTATO	Tavolyne	simile a ['tavlin']
+OK	Tavolivske	tavolivsk
+OK	Tavolivtsi	tavolivci
+OK	Tavolychi	tavoliCi
+OK	Tavolany	tavolani
+OK	Tavolets	tavolec
+OK	Tavolove	tavolov
+SCARTATO	Tavolyn	simile a ['tavlin']
+OK	Tavolopil	tavolopil
+OK	Tavolhorod	tavolhorod
+SCARTATO	Ustylivka	simile a ['ustalvka', 'ustimvka', 'ustinvka']
+SCARTATO	Ustylyne	simile a ['ustiuin']
+SCARTATO	Ustylivske	simile a ['ustilimsk']
+OK	Ustylivtsi	ustilivci
+OK	Ustylychi	ustiliCi
+OK	Ustylany	ustilani
+OK	Ustylets	ustilec
+SCARTATO	Ustylove	simile a ['ustinov']
+SCARTATO	Ustylyn	simile a ['ustiuin']
+OK	Ustylopil	ustilopil
+OK	Ustylhorod	ustilhorod
+SCARTATO	Kharlivka	esiste (forma harlvka)
+SCARTATO	Kharlyne	esiste (forma harlin)
+OK	Kharlivske	harlivsk
+SCARTATO	Kharlivtsi	simile a ['harkivci']
+SCARTATO	Kharlychi	simile a ['haliCi', 'hariCi', 'haruiCi']
+SCARTATO	Kharlany	simile a ['halani', 'hardani', 'harkani']
+SCARTATO	Kharlets	esiste (forma harlec)
+SCARTATO	Kharlove	esiste (forma harlov)
+SCARTATO	Kharlyn	esiste (forma harlin)
+OK	Kharlopil	harlopil
+OK	Kharlhorod	harlhorod
+SCARTATO	Tsebrivka	esiste (forma cebrvka)
+SCARTATO	Tsebryne	simile a ['cebin', 'cebrik', 'cehrin']
+OK	Tsebrivske	cebrivsk
+OK	Tsebrivtsi	cebrivci
+OK	Tsebrychi	cebriCi
+SCARTATO	Tsebrany	simile a ['cerani']
+SCARTATO	Tsebrets	simile a ['cerec']
+SCARTATO	Tsebrove	esiste (forma cebrov)
+SCARTATO	Tsebryn	simile a ['cebin', 'cebrik', 'cehrin']
+OK	Tsebropil	cebropil
+OK	Tsebrhorod	cebrhorod
+OK	Chervlivka	Cervlvka
+SCARTATO	Chervlyne	simile a ['Cervin']
+OK	Chervlivske	Cervlivsk
+OK	Chervlivtsi	Cervlivci
+OK	Chervlychi	CervliCi
+OK	Chervlany	Cervlani
+OK	Chervlets	Cervlec
+OK	Chervlove	Cervlov
+SCARTATO	Chervlyn	simile a ['Cervin']
+OK	Chervlopil	Cervlopil
+OK	Chervlhorod	Cervlhorod
+SCARTATO	Shyrvivka	simile a ['SirSvka']
+SCARTATO	Shyrvyne	simile a ['Sirin', 'Sirvan']
+OK	Shyrvivske	Sirvivsk
+SCARTATO	Shyrvivtsi	simile a ['Sirivci']
+SCARTATO	Shyrvychi	simile a ['SiviCi']
+SCARTATO	Shyrvany	esiste (forma Sirvani)
+SCARTATO	Shyrvets	simile a ['Sirec', 'Sirvei', 'pirvec']
+SCARTATO	Shyrvove	simile a ['Siraov', 'Sirlov']
+SCARTATO	Shyrvyn	simile a ['Sirin', 'Sirvan']
+OK	Shyrvopil	Sirvopil
+OK	Shyrvhorod	Sirvhorod
+SCARTATO	Yavalivka	simile a ['valvka', 'zavalvka']
+SCARTATO	Yavalyne	esiste (forma avalin)
+OK	Yavalivske	avalivsk
+OK	Yavalivtsi	avalivci
+OK	Yavalychi	avaliCi
+SCARTATO	Yavalany	simile a ['valani']
+SCARTATO	Yavalets	simile a ['Cvalec', 'valec']
+SCARTATO	Yavalove	esiste (forma avalov)
+SCARTATO	Yavalyn	esiste (forma avalin)
+OK	Yavalopil	avalopil
+OK	Yavalhorod	avalhorod
+OK	Hlyborivka	hliborvka
+OK	Hlyboryne	hliborin
+OK	Hlyborivske	hliborivsk
+OK	Hlyborivtsi	hliborivci
+OK	Hlyborychi	hliboriCi
+OK	Hlyborany	hliborani
+OK	Hlyborets	hliborec
+OK	Hlyborove	hliborov
+OK	Hlyboryn	hliborin
+OK	Hlyboropil	hliboropil
+OK	Hlyborhorod	hliborhorod
+OK	Dormivka	dormvka
+SCARTATO	Dormyne	simile a ['durmin', 'kormin', 'sormin']
+OK	Dormivske	dormivsk
+OK	Dormivtsi	dormivci
+OK	Dormychi	dormiCi
+SCARTATO	Dormany	simile a ['cormani', 'dorbani']
+SCARTATO	Dormets	esiste (forma dormec)
+SCARTATO	Dormove	esiste (forma dormov)
+SCARTATO	Dormyn	simile a ['durmin', 'kormin', 'sormin']
+OK	Dormopil	dormopil
+OK	Dormhorod	dormhorod
+OK	Lavryshivka	lavriSvka
+OK	Lavryshyne	lavriSin
+OK	Lavryshivske	lavriSivsk
+OK	Lavryshivtsi	lavriSivci
+OK	Lavryshychi	lavriSiCi
+OK	Lavryshany	lavriSani
+OK	Lavryshets	lavriSec
+OK	Lavryshove	lavriSov
+OK	Lavryshyn	lavriSin
+OK	Lavryshopil	lavriSopil
+OK	Lavryshhorod	lavriShorod
+OK	Zvenyhivka	zvenihvka
+OK	Zvenyhyne	zvenihin
+OK	Zvenyhivske	zvenihivsk
+OK	Zvenyhivtsi	zvenihivci
+OK	Zvenyhychi	zvenihiCi
+OK	Zvenyhany	zvenihani
+OK	Zvenyhets	zvenihec
+SCARTATO	Zvenyhove	esiste (forma zvenihov)
+OK	Zvenyhyn	zvenihin
+OK	Zvenyhopil	zvenihopil
+SCARTATO	Zvenyhhorod	esiste (forma zvenihorod)
+SCARTATO	Prystynivka	simile a ['Cristinvka', 'hristinvka']
+OK	Prystynyne	pristinin
+OK	Prystynivske	pristinivsk
+OK	Prystynivtsi	pristinivci
+OK	Prystynychi	pristiniCi
+OK	Prystynany	pristinani
+OK	Prystynets	pristinec
+OK	Prystynove	pristinov
+OK	Prystynyn	pristinin
+OK	Prystynopil	pristinopil
+OK	Prystynhorod	pristinhorod
+SCARTATO	Volokhivka	esiste (forma volohvka)
+SCARTATO	Volokhyne	esiste (forma volohin)
+SCARTATO	Volokhivske	esiste (forma volohivsk)
+OK	Volokhivtsi	volohivci
+OK	Volokhychi	volohiCi
+SCARTATO	Volokhany	simile a ['dolohani']
+SCARTATO	Volokhets	simile a ['volovec']
+SCARTATO	Volokhove	esiste (forma volohov)
+SCARTATO	Volokhyn	esiste (forma volohin)
+OK	Volokhopil	volohopil
+OK	Volokhhorod	volohorod
+SCARTATO	Hnylivka	esiste (forma hnilvka)
+SCARTATO	Hnylyne	esiste (forma hnilin)
+SCARTATO	Hnylivske	simile a ['hnilinsk']
+OK	Hnylivtsi	hnilivci
+OK	Hnylychi	hniliCi
+SCARTATO	Hnylany	simile a ['hnilain']
+SCARTATO	Hnylets	esiste (forma hnilec)
+SCARTATO	Hnylove	esiste (forma hnilov)
+SCARTATO	Hnylyn	esiste (forma hnilin)
+OK	Hnylopil	hnilopil
+OK	Hnylhorod	hnilhorod
+SCARTATO	Sviatylivka	esiste (forma svatilvka)
+OK	Sviatylyne	svatilin
+OK	Sviatylivske	svatilivsk
+OK	Sviatylivtsi	svatilivci
+OK	Sviatylychi	svatiliCi
+OK	Sviatylany	svatilani
+OK	Sviatylets	svatilec
+SCARTATO	Sviatylove	esiste (forma svatilov)
+OK	Sviatylyn	svatilin
+OK	Sviatylopil	svatilopil
+OK	Sviatylhorod	svatilhorod
+SCARTATO	Kalytivka	simile a ['alitvka', 'kalinvka', 'kalitva']
+SCARTATO	Kalytyne	esiste (forma kalitin)
+SCARTATO	Kalytivske	simile a ['kalinivsk']
+OK	Kalytivtsi	kalitivci
+SCARTATO	Kalytychi	esiste (forma kalitiCi)
+SCARTATO	Kalytany	esiste (forma kalitani)
+SCARTATO	Kalytets	simile a ['kaitec', 'kalivec']
+SCARTATO	Kalytove	esiste (forma kalitov)
+SCARTATO	Kalytyn	esiste (forma kalitin)
+OK	Kalytopil	kalitopil
+SCARTATO	Kalythorod	simile a ['kalinhorod']
+OK	Mokrynivka	mokrinvka
+SCARTATO	Mokrynyne	esiste (forma mokrinin)
+OK	Mokrynivske	mokrinivsk
+OK	Mokrynivtsi	mokrinivci
+OK	Mokrynychi	mokriniCi
+OK	Mokrynany	mokrinani
+OK	Mokrynets	mokrinec
+OK	Mokrynove	mokrinov
+SCARTATO	Mokrynyn	esiste (forma mokrinin)
+OK	Mokrynopil	mokrinopil
+OK	Mokrynhorod	mokrinhorod
+SCARTATO	Ozharivka	esiste (forma oZarvka)
+SCARTATO	Ozharyne	simile a ['oparin']
+OK	Ozharivske	oZarivsk
+OK	Ozharivtsi	oZarivci
+OK	Ozharychi	oZariCi
+SCARTATO	Ozharany	simile a ['oparani']
+OK	Ozharets	oZarec
+SCARTATO	Ozharove	esiste (forma oZarov)
+SCARTATO	Ozharyn	simile a ['oparin']
+OK	Ozharopil	oZaropil
+OK	Ozharhorod	oZarhorod
+SCARTATO	Lysynivka	simile a ['liSinvka', 'lisinka', 'lisnvka']
+SCARTATO	Lysynyne	esiste (forma lisinin)
+OK	Lysynivske	lisinivsk
+OK	Lysynivtsi	lisinivci
+SCARTATO	Lysynychi	esiste (forma lisiniCi)
+SCARTATO	Lysynany	simile a ['lisiCani', 'lisicani']
+SCARTATO	Lysynets	esiste (forma lisinec)
+SCARTATO	Lysynove	simile a ['kisinov', 'lisiCov', 'lisinos']
+SCARTATO	Lysynyn	esiste (forma lisinin)
+OK	Lysynopil	lisinopil
+OK	Lysynhorod	lisinhorod
+OK	Pidborivka	pidborvka
+OK	Pidboryne	pidborin
+OK	Pidborivske	pidborivsk
+OK	Pidborivtsi	pidborivci
+OK	Pidborychi	pidboriCi
+SCARTATO	Pidborany	simile a ['podborani']
+OK	Pidborets	pidborec
+OK	Pidborove	pidborov
+OK	Pidboryn	pidborin
+OK	Pidboropil	pidboropil
+OK	Pidborhorod	pidborhorod
+SCARTATO	Rudavivka	simile a ['rudavka']
+SCARTATO	Rudavyne	esiste (forma rudavin)
+OK	Rudavivske	rudavivsk
+OK	Rudavivtsi	rudavivci
+OK	Rudavychi	rudaviCi
+OK	Rudavany	rudavani
+SCARTATO	Rudavets	esiste (forma rudavec)
+OK	Rudavove	rudavov
+SCARTATO	Rudavyn	esiste (forma rudavin)
+OK	Rudavopil	rudavopil
+OK	Rudavhorod	rudavhorod
+SCARTATO	Stryzhivka	esiste (forma striZvka)
+SCARTATO	Stryzhyne	simile a ['striZen', 'striZi', 'striZiv']
+OK	Stryzhivske	striZivsk
+OK	Stryzhivtsi	striZivci
+OK	Stryzhychi	striZiCi
+OK	Stryzhany	striZani
+SCARTATO	Stryzhets	esiste (forma striZec)
+SCARTATO	Stryzhove	esiste (forma striZov)
+SCARTATO	Stryzhyn	simile a ['striZen', 'striZi', 'striZiv']
+OK	Stryzhopil	striZopil
+OK	Stryzhhorod	striZhorod
+SCARTATO	Dovzhanivka	simile a ['dovZanka']
+OK	Dovzhanyne	dovZanin
+OK	Dovzhanivske	dovZanivsk
+OK	Dovzhanivtsi	dovZanivci
+OK	Dovzhanychi	dovZaniCi
+OK	Dovzhanany	dovZanani
+SCARTATO	Dovzhanets	simile a ['dovZinec']
+OK	Dovzhanove	dovZanov
+OK	Dovzhanyn	dovZanin
+OK	Dovzhanopil	dovZanopil
+OK	Dovzhanhorod	dovZanhorod
+SCARTATO	Krutylivka	esiste (forma krutilvka)
+OK	Krutylyne	krutilin
+OK	Krutylivske	krutilivsk
+OK	Krutylivtsi	krutilivci
+OK	Krutylychi	krutiliCi
+OK	Krutylany	krutilani
+OK	Krutylets	krutilec
+OK	Krutylove	krutilov
+OK	Krutylyn	krutilin
+OK	Krutylopil	krutilopil
+OK	Krutylhorod	krutilhorod
+OK	Bervlivka	bervlvka
+SCARTATO	Bervlyne	simile a ['berlin']
+OK	Bervlivske	bervlivsk
+OK	Bervlivtsi	bervlivci
+OK	Bervlychi	bervliCi
+OK	Bervlany	bervlani
+OK	Bervlets	bervlec
+OK	Bervlove	bervlov
+SCARTATO	Bervlyn	simile a ['berlin']
+OK	Bervlopil	bervlopil
+OK	Bervlhorod	bervlhorod
+OK	Zhytanivka	Zitanvka
+SCARTATO	Zhytanyne	esiste (forma Zitanin)
+OK	Zhytanivske	Zitanivsk
+OK	Zhytanivtsi	Zitanivci
+OK	Zhytanychi	ZitaniCi
+OK	Zhytanany	Zitanani
+OK	Zhytanets	Zitanec
+SCARTATO	Zhytanove	simile a ['Zitnov']
+SCARTATO	Zhytanyn	esiste (forma Zitanin)
+OK	Zhytanopil	Zitanopil
+OK	Zhytanhorod	Zitanhorod
+SCARTATO	Kozharivka	simile a ['kolarvka', 'komarvka']
+SCARTATO	Kozharyne	simile a ['koSarin', 'koZurin', 'komarin']
+OK	Kozharivske	koZarivsk
+SCARTATO	Kozharivtsi	simile a ['komarivci']
+SCARTATO	Kozharychi	simile a ['komariCi', 'kovariCi']
+OK	Kozharany	koZarani
+OK	Kozharets	koZarec
+SCARTATO	Kozharove	simile a ['kolarov', 'komarov', 'kovarov']
+SCARTATO	Kozharyn	simile a ['koSarin', 'koZurin', 'komarin']
+OK	Kozharopil	koZaropil
+OK	Kozharhorod	koZarhorod
+OK	Torchynivka	torCinvka
+OK	Torchynyne	torCinin
+OK	Torchynivske	torCinivsk
+OK	Torchynivtsi	torCinivci
+OK	Torchynychi	torCiniCi
+OK	Torchynany	torCinani
+OK	Torchynets	torCinec
+SCARTATO	Torchynove	esiste (forma torCinov)
+OK	Torchynyn	torCinin
+OK	Torchynopil	torCinopil
+OK	Torchynhorod	torCinhorod
+SCARTATO	Lebydivka	simile a ['lebedvka']
+SCARTATO	Lebydyne	simile a ['lebedin']
+OK	Lebydivske	lebidivsk
+OK	Lebydivtsi	lebidivci
+OK	Lebydychi	lebidiCi
+OK	Lebydany	lebidani
+OK	Lebydets	lebidec
+OK	Lebydove	lebidov
+SCARTATO	Lebydyn	simile a ['lebedin']
+OK	Lebydopil	lebidopil
+OK	Lebydhorod	lebidhorod

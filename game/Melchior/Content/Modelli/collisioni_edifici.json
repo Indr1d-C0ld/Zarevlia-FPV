@@ -1,0 +1,942 @@
+{
+ "SM_Casa_0_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.7
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     1.7
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.962571253013435
+    ],
+    "mezze": [
+     5.0,
+     2.0,
+     1.5625712530134346
+    ]
+   }
+  ]
+ },
+ "SM_Casa_0_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.7
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     1.7
+    ]
+   }
+  ]
+ },
+ "SM_Casa_0_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     0.9
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     0.9
+    ]
+   }
+  ]
+ },
+ "SM_Casa_1_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.7
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     1.7
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.554700538379252
+    ],
+    "mezze": [
+     5.0,
+     2.0,
+     1.1547005383792517
+    ]
+   }
+  ]
+ },
+ "SM_Casa_1_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.7
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     1.7
+    ]
+   }
+  ]
+ },
+ "SM_Casa_1_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     0.9
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     0.9
+    ]
+   }
+  ]
+ },
+ "SM_Casa_2_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.7
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     1.7
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     6.5,
+     0.0,
+     1.3
+    ],
+    "mezze": [
+     1.5,
+     2.4,
+     1.3
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.962571253013435
+    ],
+    "mezze": [
+     5.0,
+     2.0,
+     1.5625712530134346
+    ]
+   }
+  ]
+ },
+ "SM_Casa_2_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.7
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     1.7
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     6.5,
+     0.0,
+     1.3
+    ],
+    "mezze": [
+     1.5,
+     2.4,
+     1.3
+    ]
+   }
+  ]
+ },
+ "SM_Casa_2_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     0.9
+    ],
+    "mezze": [
+     5.0,
+     4.0,
+     0.9
+    ]
+   }
+  ]
+ },
+ "SM_Stalla_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.75
+    ],
+    "mezze": [
+     30.0,
+     6.0,
+     1.75
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.71207867750547
+    ],
+    "mezze": [
+     30.0,
+     3.0,
+     1.2120786775054704
+    ]
+   }
+  ]
+ },
+ "SM_Stalla_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.75
+    ],
+    "mezze": [
+     30.0,
+     6.0,
+     1.75
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.71207867750547
+    ],
+    "mezze": [
+     30.0,
+     3.0,
+     1.2120786775054704
+    ]
+   }
+  ]
+ },
+ "SM_Stalla_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mezze": [
+     30.0,
+     6.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ "SM_Condominio_5_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -22.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -7.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     7.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     22.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   }
+  ]
+ },
+ "SM_Condominio_5_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -22.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -7.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     7.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     22.5,
+     0.0,
+     5.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     5.0
+    ]
+   }
+  ]
+ },
+ "SM_Condominio_5_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -22.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -7.5,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     8.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     7.5,
+     0.0,
+     2.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     2.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     22.5,
+     0.0,
+     2.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ "SM_Condominio_9_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -22.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -7.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     7.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     22.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "SM_Condominio_9_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -22.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -7.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     7.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     22.5,
+     0.0,
+     11.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     11.0
+    ]
+   }
+  ]
+ },
+ "SM_Condominio_9_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -22.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     -7.5,
+     0.0,
+     14.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     14.0
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     7.5,
+     0.0,
+     3.5
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     3.5
+    ]
+   },
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     22.5,
+     0.0,
+     2.0
+    ],
+    "mezze": [
+     7.5,
+     6.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ "SM_Capannone_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     6.0
+    ],
+    "mezze": [
+     35.0,
+     14.0,
+     6.0
+    ]
+   }
+  ]
+ },
+ "SM_Capannone_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     6.0
+    ],
+    "mezze": [
+     35.0,
+     14.0,
+     6.0
+    ]
+   }
+  ]
+ },
+ "SM_Capannone_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     2.0
+    ],
+    "mezze": [
+     35.0,
+     14.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ "SM_Hangar_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.5
+    ],
+    "mezze": [
+     20.0,
+     10.2,
+     4.5
+    ]
+   }
+  ]
+ },
+ "SM_Hangar_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     2.025
+    ],
+    "mezze": [
+     20.0,
+     10.2,
+     2.025
+    ]
+   }
+  ]
+ },
+ "SM_Chiesa_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.5
+    ],
+    "mezze": [
+     10.0,
+     6.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ "SM_Chiesa_danneggiato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.5
+    ],
+    "mezze": [
+     10.0,
+     6.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ "SM_Chiesa_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     2.0
+    ],
+    "mezze": [
+     10.0,
+     6.0,
+     2.0
+    ]
+   }
+  ]
+ },
+ "SM_Campanile_intatto": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     9.0
+    ],
+    "mezze": [
+     3.0,
+     3.0,
+     9.0
+    ]
+   },
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     21.5
+    ],
+    "mezze": [
+     2.2,
+     2.2,
+     3.5
+    ]
+   }
+  ]
+ },
+ "SM_Campanile_crollato": {
+  "forme": [
+   {
+    "forma": "scatola",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     3.6
+    ],
+    "mezze": [
+     3.0,
+     3.0,
+     3.6
+    ]
+   }
+  ]
+ },
+ "SM_Silos_intatto": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     8.0
+    ],
+    "mezze": [
+     3.0,
+     3.0,
+     8.0
+    ]
+   }
+  ]
+ },
+ "SM_Silos_crollato": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     4.5
+    ],
+    "mezze": [
+     3.0,
+     3.0,
+     4.5
+    ]
+   }
+  ]
+ },
+ "SM_Ciminiera_intatto": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     27.5
+    ],
+    "mezze": [
+     1.8,
+     1.8,
+     27.5
+    ]
+   }
+  ]
+ },
+ "SM_Ciminiera_crollato": {
+  "forme": [
+   {
+    "forma": "cilindro",
+    "materiale": "rigido",
+    "centro": [
+     0.0,
+     0.0,
+     11.0
+    ],
+    "mezze": [
+     1.8,
+     1.8,
+     11.0
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+nome,x,y,tipo,parte,nodo,nodo_ferrovia,case_intatte,case_danneggiate,case_crollate,condomini,nota
+Lavryshopil,4000,1600,citta,K,0,126,972,25,0,264,quartieri nord
+Kostenhorod,27000,7500,citta,F,379,-1,479,281,166,194,
+Mokrynivka,30000,3500,villaggio,K,400,-1,183,13,11,0,
+Kozharets,18800,6800,villaggio,K,99,-1,140,70,30,0,
+Zhytanivka,2200,12000,villaggio,K,585,-1,128,0,0,0,
+Nyvalivka,8000,15400,villaggio,K,613,715,107,1,0,0,
+Krutylove,10000,25500,villaggio,K,919,375,232,5,0,0,
+Hlyboryne,16000,17000,villaggio,F,255,847,170,61,25,0,
+Zvenyhivtsi,18000,27500,villaggio,F,569,-1,157,46,18,0,
+Tavolivka,19500,22500,villaggio,F,298,315,76,31,23,0,
+Ryzhanyne,18300,12600,villaggio,F,887,-1,6,25,112,0,abbandonato
+Dovzhanyn,22700,20600,nodo,F,703,449,33,44,47,0,
+Bervlivka,24000,24000,villaggio,U,776,-1,73,34,14,0,
+Yavalivtsi,21600,16300,villaggio,U,123,-1,97,57,29,0,
+Hesmovo,29500,22000,base,U,927,376,0,0,0,0,nodo ferroviario
+Torvinsk,28500,28000,base,U,790,535,0,0,0,0,base
+Gledninsk,30000,15500,base,U,474,-1,0,0,0,0,campo droni
+Kosogino,26500,13500,base,U,445,-1,0,0,0,0,deposito
