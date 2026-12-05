@@ -1458,6 +1458,8 @@ void AMelDronePawn::UpdateStats(double Dt)
 	const FString DroneName = bFiberDrone ? TEXT("Vespra-F") : TEXT("Vespra-7");
 	// Sortita: dall'armamento (o dal rilascio dal drone madre) al disarmo o alla perdita.
 	const bool bArmedNow = T.armed && !bCarried && !T.destroyed;
+	// Per l'HUD: il drone non vola più, e perché (da lì si chiede un drone nuovo).
+	Gcs.GoneKind = bExpended ? 2 : T.destroyed ? 1 : (bStFiberLost && !St->InSortie()) ? 3 : 0;
 	// Regolazione «danni del drone: no» della campagna: il drone torna intero a ogni fotogramma. È un aiuto: la
 	// sortita va nell'archivio assistito e non sblocca achievements (design/02).
 	const UMelProfileSubsystem* Camp = GetGameInstance()->GetSubsystem<UMelProfileSubsystem>();

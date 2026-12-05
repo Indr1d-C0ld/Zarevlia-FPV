@@ -462,6 +462,38 @@ void AMelHUD::DrawHUD()
 				DrawText(L2, FLinearColor(0.9f, 0.92f, 0.95f), (W - Bw) * 0.5f, H * 0.535f + Ah + 12.f, Font, Ss);
 			}
 		}
+		// Drone distrutto, impiegato o perso: lo dice in chiaro e offre un drone nuovo o il menu. Dopo due secondi, per
+		// lasciare vedere l'urto.
+		GoneS = Q.GoneKind != 0 ? GoneS + RenderDelta : 0.f;
+		if (Q.GoneKind != 0 && GoneS > 2.f && MenuScreen == 0)
+		{
+			const float Sg = FMath::Max(H / 1080.f, 0.6f);
+			const TCHAR* Title = Q.GoneKind == 2 ? TEXT("DRONE IMPIEGATO SUL BERSAGLIO") : Q.GoneKind == 3 ? TEXT("DRONE PERSO: FIBRA ROTTA") : TEXT("DRONE DISTRUTTO");
+			const FString Why = Q.GoneKind == 2 ? FString(TEXT("La carica ha agito: l'analisi del colpo è in basso a destra."))
+								: Q.GoneKind == 3 ? FString(TEXT("Senza la fibra non c'è altro collegamento: dove è sceso, resta."))
+								: Q.bStrike ? FString(TEXT("La carica d'urto non era innescata: l'urto da solo non provoca scoppi."))
+											: FString(TEXT("Nessuna carica a bordo: l'urto da solo non provoca scoppi. Per colpire serve la carica d'urto (L a terra, o «Carico» nel volo libero) con l'innesco armato (F)."));
+			const FString Keys = TEXT("Invio o A: nuovo drone al punto di partenza      Esc o Start: menu");
+			float Tw = 0.f, Th = 0.f, Ww = 0.f, Wh = 0.f, Kw = 0.f, Kh = 0.f;
+			GetTextSize(Title, Tw, Th, Font, Sg * 2.0f);
+			GetTextSize(Why, Ww, Wh, Font, Sg * 1.15f);
+			GetTextSize(Keys, Kw, Kh, Font, Sg * 1.25f);
+			const float Bw = FMath::Max3(Tw, Ww, Kw) + 60.f, Y0 = H * 0.27f;
+			DrawRect(FLinearColor(0.02f, 0.03f, 0.04f, 0.88f), (W - Bw) * 0.5f, Y0, Bw, Th + Wh + Kh + 64.f);
+			DrawText(Title, Q.GoneKind == 2 ? FLinearColor(1.f, 0.8f, 0.35f) : FLinearColor(1.f, 0.4f, 0.3f), (W - Tw) * 0.5f, Y0 + 14.f, Font, Sg * 2.0f);
+			DrawText(Why, FLinearColor(0.9f, 0.92f, 0.95f), (W - Ww) * 0.5f, Y0 + 26.f + Th, Font, Sg * 1.15f);
+			DrawText(Keys, FLinearColor(1.f, 0.8f, 0.35f), (W - Kw) * 0.5f, Y0 + 44.f + Th + Wh, Font, Sg * 1.25f);
+			if (PlayerOwner && !Q.bOpen && !bGoneReload && (PlayerOwner->WasInputKeyJustPressed(EKeys::Enter) || PlayerOwner->WasInputKeyJustPressed(EKeys::Gamepad_FaceButton_Bottom)))
+				if (UMelProfileSubsystem* Pr = GetGameInstance() ? GetGameInstance()->GetSubsystem<UMelProfileSubsystem>() : nullptr)
+				{
+					// Il livello si ricarica nella stessa sessione (campagna o volo libero), dritti in volo.
+					UE_LOG(LogTemp, Display, TEXT("Melchior: nuovo drone chiesto dopo la perdita (%d)"), Q.GoneKind);
+					Pr->bSkipMenuOnce = true;
+					bGoneReload = true;   // il livello non si ricarica nello stesso fotogramma: una richiesta sola
+					UGameplayStatics::OpenLevel(this, FName(*UGameplayStatics::GetCurrentLevelName(this)));
+					return;
+				}
+		}
 		if (Q.NoticeS > 0.f && !Q.Notice.IsEmpty())
 		{
 			const float S3 = FMath::Max(H / 1080.f, 0.6f) * 1.35f;

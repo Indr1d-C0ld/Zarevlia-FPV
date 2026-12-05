@@ -83,7 +83,7 @@ void AMelHUD::DrawMenu()
 		// ---- Menu principale e menu di pausa.
 		struct FItem { const TCHAR* Label; int32 Act; };
 		static const FItem Main[] = {{TEXT("Vola"), 0}, {TEXT("Volo libero"), 11}, {TEXT("Nuova campagna"), 8}, {TEXT("Profili"), 3}, {TEXT("Statistiche"), 4}, {TEXT("Statistiche globali"), 9}, {TEXT("Achievements"), 5}, {TEXT("Impostazioni"), 7}, {TEXT("Comandi"), 6}, {TEXT("Esci dal gioco"), -1}};
-		static const FItem Pause[] = {{TEXT("Riprendi il volo"), 0}, {TEXT("Ultima sortita"), 10}, {TEXT("Statistiche"), 4}, {TEXT("Statistiche globali"), 9}, {TEXT("Achievements"), 5}, {TEXT("Impostazioni"), 7}, {TEXT("Comandi"), 6}, {TEXT("Salva ed esci dal gioco"), -1}};
+		static const FItem Pause[] = {{TEXT("Riprendi il volo"), 0}, {TEXT("Nuovo drone (riparti dal punto di partenza)"), -2}, {TEXT("Ultima sortita"), 10}, {TEXT("Statistiche"), 4}, {TEXT("Statistiche globali"), 9}, {TEXT("Achievements"), 5}, {TEXT("Impostazioni"), 7}, {TEXT("Comandi"), 6}, {TEXT("Menu principale"), -3}, {TEXT("Salva ed esci dal gioco"), -1}};
 		const FItem* Items = MenuScreen == 1 ? Main : Pause;
 		const int32 N = MenuScreen == 1 ? UE_ARRAY_COUNT(Main) : UE_ARRAY_COUNT(Pause);
 		DrawText(MenuScreen == 1 ? TEXT("Menu principale") : TEXT("Pausa"), kText, X0, Top - 46.f * S, F, S * 1.5f);
@@ -102,6 +102,14 @@ void AMelHUD::DrawMenu()
 		{
 			const int32 Act = bBack ? 0 : Items[MenuSel].Act;
 			if (Act == -1) { OpenMenu(0); FPlatformMisc::RequestExit(false); }
+			else if (Act == -2 || Act == -3)
+			{
+				// Il livello si ricarica (il mondo si salva uscendo): con un drone nuovo dritti in volo, oppure al menu principale.
+				Pr->bSkipMenuOnce = Act == -2;
+				OpenMenu(0);
+				UGameplayStatics::OpenLevel(this, FName(*UGameplayStatics::GetCurrentLevelName(this)));
+				return;
+			}
 			else if (Act == 6) MenuScreen = 6;
 			else if (Act == 0)
 			{

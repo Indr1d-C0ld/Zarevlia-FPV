@@ -71,6 +71,7 @@ struct FMelGcsData
 	int32 GateIndex = 0, GateCount = 0, Lap = 0;
 	float LapS = 0.f, BestLapS = 0.f, LastLapS = 0.f, GateDistM = 0.f, GateBearingDeg = 0.f, GateUpM = 0.f;
 	bool bStrike = false, bStrikeReady = false, bExpended = false;
+	int32 GoneKind = 0;   // il drone non vola più: 1 distrutto, 2 impiegato sul bersaglio, 3 perso per la fibra rotta (0: vola)
 	float StrikeSafeM = 0.f, StrikeDistM = -1.f, StrikeTimeS = -1.f, StrikeSpeed = 0.f;
 	FString StrikeState;
 	float PayloadKg = 0.f, NoticeS = 0.f;

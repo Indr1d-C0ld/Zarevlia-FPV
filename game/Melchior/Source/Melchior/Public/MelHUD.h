@@ -17,6 +17,8 @@ public:
 	bool bShowHelp = false;   // schermata dei comandi (H, o Start sul pad)
 	TArray<struct FMelStatsNotice> StatNotices;   // avvisi di achievements e gradi in coda
 	float StatNoticeS = 0.f;
+	bool bGoneReload = false;
+	float GoneS = 0.f;   // da quanti secondi il drone non vola più (riquadro «drone distrutto»)
 	int32 SortiesSeen = -1;
 	void DrawHelp();
 	// Menu di gioco (piano M1): 0 chiuso, 1 principale, 2 pausa, 3 profili, 4 statistiche, 5 achievements, 6 comandi.
