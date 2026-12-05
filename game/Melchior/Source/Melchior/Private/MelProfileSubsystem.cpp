@@ -253,6 +253,7 @@ void UMelProfileSubsystem::LoadSettings()
 	J->TryGetNumberField(TEXT("ratei_al_centro"), S.CenterPct);
 	J->TryGetNumberField(TEXT("curva_ratei"), S.RateExpo);
 	J->TryGetNumberField(TEXT("inclinazione_max"), S.AngleLimit);
+	J->TryGetNumberField(TEXT("velocita_posizione"), S.PosSpeed);
 	J->TryGetNumberField(TEXT("curva_gas"), S.ThrottleExpo);
 	J->TryGetNumberField(TEXT("smorzamento_levette"), S.Smoothing);
 	S.PadPreset = FMath::Clamp(S.PadPreset, 0, 3);
@@ -260,9 +261,12 @@ void UMelProfileSubsystem::LoadSettings()
 	S.RollPitchMax = FMath::Clamp(S.RollPitchMax, 120, 900);
 	S.CenterPct = FMath::Clamp(S.CenterPct, 10, 60);
 	S.RateExpo = FMath::Clamp(S.RateExpo, 0, 80);
-	S.AngleLimit = FMath::Clamp(S.AngleLimit, 20, 60);
+	S.AngleLimit = FMath::Clamp(S.AngleLimit, 15, 60);
+	S.PosSpeed = FMath::Clamp(S.PosSpeed, 3, 20);
 	S.ThrottleExpo = FMath::Clamp(S.ThrottleExpo, 0, 60);
 	S.Smoothing = FMath::Clamp(S.Smoothing, 0, 150);
+	// Un preset salvato si rilegge dai valori di oggi: se la taratura dei preset cambia, il profilo la segue.
+	if (S.PadPreset <= 2) S.ApplyPadPreset(S.PadPreset);
 	J->TryGetNumberField(TEXT("campo_visivo"), S.Fov);
 	J->TryGetBoolField(TEXT("scossa_telecamera"), S.bCameraShake);
 	J->TryGetNumberField(TEXT("qualita"), S.Quality);
@@ -303,6 +307,7 @@ bool UMelProfileSubsystem::SaveSettings() const
 	J->SetNumberField(TEXT("ratei_al_centro"), S.CenterPct);
 	J->SetNumberField(TEXT("curva_ratei"), S.RateExpo);
 	J->SetNumberField(TEXT("inclinazione_max"), S.AngleLimit);
+	J->SetNumberField(TEXT("velocita_posizione"), S.PosSpeed);
 	J->SetNumberField(TEXT("curva_gas"), S.ThrottleExpo);
 	J->SetNumberField(TEXT("smorzamento_levette"), S.Smoothing);
 	J->SetNumberField(TEXT("campo_visivo"), S.Fov);

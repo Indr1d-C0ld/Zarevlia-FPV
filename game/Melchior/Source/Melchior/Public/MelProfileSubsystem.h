@@ -25,29 +25,30 @@ struct FMelSettings
 	int32 VolDrone = 100, VolAmbient = 100, VolBlast = 100, VolCue = 100;   // % per gruppo (0–150)
 	// Comandi.
 	int32 StickMode = 2;           // 1–4
-	int32 Deadzone = 6;            // % (0–20)
-	int32 Expo = 15;               // % (0–50)
+	int32 Deadzone = 8;            // % (0–20)
+	int32 Expo = 30;               // % (0–50)
 	// Regolazione fine del pad (schermata «Regolazione del pad»). I valori predefiniti sono quelli del preset «normale».
 	int32 PadPreset = 1;           // 0 dolce, 1 normale, 2 sportivo, 3 personale (un valore cambiato a mano)
-	int32 YawMax = 220;            // °/s d'imbardata a fondo corsa (60–600)
-	int32 RollPitchMax = 420;      // °/s di rollio e beccheggio a fondo corsa, in acrobatico (120–900)
-	int32 CenterPct = 25;          // % del massimo che vale vicino al centro (10–60): più bassa, più fine
-	int32 RateExpo = 25;           // % di curva dei ratei (0–80)
-	int32 AngleLimit = 45;         // ° d'inclinazione massima nelle modalità stabilizzate (20–60)
-	int32 ThrottleExpo = 20;       // % di curva del gas attorno al punto di sostentamento (0–60)
-	int32 Smoothing = 30;          // ms di smorzamento delle levette (0–150)
+	int32 YawMax = 150;            // °/s d'imbardata a fondo corsa (60–600)
+	int32 RollPitchMax = 360;      // °/s di rollio e beccheggio a fondo corsa, in acrobatico (120–900)
+	int32 CenterPct = 20;          // % del massimo che vale vicino al centro (10–60): più bassa, più fine
+	int32 RateExpo = 40;           // % di curva dei ratei (0–80)
+	int32 AngleLimit = 30;         // ° d'inclinazione massima nelle modalità stabilizzate (15–60)
+	int32 PosSpeed = 9;            // m/s di velocità massima in POSIZIONE (3–20)
+	int32 ThrottleExpo = 30;       // % di curva del gas attorno al punto di sostentamento (0–60)
+	int32 Smoothing = 60;          // ms di smorzamento delle levette (0–150)
 	// Scrive i valori di un preset del pad (0–2); con 3 lascia tutto com'è.
 	void ApplyPadPreset(int32 P)
 	{
 		PadPreset = FMath::Clamp(P, 0, 3);
-		static const int32 T[3][9] = {
-			// imbardata, rollio/beccheggio, centro, curva ratei, expo levette, zona morta, inclinazione, curva gas, smorzamento
-			{150, 300, 25, 30, 20, 8, 35, 30, 60},
-			{220, 420, 25, 25, 15, 6, 45, 20, 30},
-			{500, 670, 30, 0, 10, 5, 60, 0, 0}};
+		static const int32 T[3][10] = {
+			// imbardata, rollio/beccheggio, centro, curva ratei, expo levette, zona morta, inclinazione, velocità, curva gas, smorzamento
+			{100, 300, 20, 50, 40, 10, 22, 6, 40, 90},
+			{150, 360, 20, 40, 30, 8, 30, 9, 30, 60},
+			{500, 670, 30, 0, 10, 5, 60, 15, 0, 0}};
 		if (PadPreset > 2) return;
 		const int32* V = T[PadPreset];
-		YawMax = V[0]; RollPitchMax = V[1]; CenterPct = V[2]; RateExpo = V[3]; Expo = V[4]; Deadzone = V[5]; AngleLimit = V[6]; ThrottleExpo = V[7]; Smoothing = V[8];
+		YawMax = V[0]; RollPitchMax = V[1]; CenterPct = V[2]; RateExpo = V[3]; Expo = V[4]; Deadzone = V[5]; AngleLimit = V[6]; PosSpeed = V[7]; ThrottleExpo = V[8]; Smoothing = V[9];
 	}
 	// Video.
 	int32 Fov = 120;               // gradi, telecamera di volo (90–150)

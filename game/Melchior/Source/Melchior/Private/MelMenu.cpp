@@ -415,12 +415,13 @@ void AMelHUD::DrawMenu()
 		FMelSettings& G = Pr->Settings;
 		struct FPad { const TCHAR* Group; const TCHAR* Label; int32* Int; int32 Min, Max, Step; const TCHAR* Unit; const TCHAR* Names[4]; const TCHAR* Hint; };
 		const FPad Opts[] = {
-			{TEXT("PRESET"), TEXT("Preset"), &G.PadPreset, 0, 3, 1, TEXT(""), {TEXT("dolce"), TEXT("normale"), TEXT("sportivo"), TEXT("personale")}, TEXT("Dolce: per cominciare e per la precisione. Normale: predefinito per il gamepad. Sportivo: i ratei da radiocomando del drone di base.")},
+			{TEXT("PRESET"), TEXT("Preset"), &G.PadPreset, 0, 3, 1, TEXT(""), {TEXT("dolce"), TEXT("normale"), TEXT("sportivo"), TEXT("personale")}, TEXT("Dolce: lento e fine, per cominciare e per mirare. Normale: predefinito per il gamepad. Sportivo: i ratei da radiocomando del drone di base.")},
 			{TEXT("SENSIBILITÀ"), TEXT("Imbardata a fondo corsa"), &G.YawMax, 60, 600, 10, TEXT("°/s"), {}, TEXT("Quanto in fretta ruota sull'asse verticale con la levetta tutta di lato.")},
 			{nullptr, TEXT("Rollio e beccheggio a fondo corsa"), &G.RollPitchMax, 120, 900, 30, TEXT("°/s"), {}, TEXT("Vale in acrobatico; nelle modalità stabilizzate la levetta comanda l'inclinazione.")},
 			{nullptr, TEXT("Finezza vicino al centro"), &G.CenterPct, 10, 60, 5, TEXT("% del massimo"), {}, TEXT("Più bassa: piccoli movimenti della levetta danno correzioni più piccole.")},
 			{nullptr, TEXT("Curva dei ratei"), &G.RateExpo, 0, 80, 5, TEXT("%"), {}, TEXT("Più alta: la risposta resta fine più a lungo e cresce verso il fondo corsa.")},
-			{nullptr, TEXT("Inclinazione massima da stabilizzato"), &G.AngleLimit, 20, 60, 5, TEXT("°"), {}, TEXT("Più bassa: il drone è più docile e più lento; più alta: più veloce e più difficile da fermare.")},
+			{nullptr, TEXT("Inclinazione massima da stabilizzato"), &G.AngleLimit, 15, 60, 5, TEXT("°"), {}, TEXT("Vale in ANGOLO e QUOTA. Più bassa: il drone è più docile e più lento; più alta: più veloce e più difficile da fermare.")},
+			{nullptr, TEXT("Velocità massima in POSIZIONE"), &G.PosSpeed, 3, 20, 1, TEXT("m/s"), {}, TEXT("In POSIZIONE la levetta destra comanda la velocità; al centro il drone frena e resta fermo dov'è.")},
 			{TEXT("LEVETTE"), TEXT("Zona morta"), &G.Deadzone, 0, 20, 1, TEXT("%"), {}, TEXT("Alzala se il drone deriva o ruota da solo con le levette al centro.")},
 			{nullptr, TEXT("Curva delle levette (expo)"), &G.Expo, 0, 50, 5, TEXT("%"), {}, TEXT("Più alta: più dolce al centro, più brusca ai bordi. Si somma alla curva dei ratei.")},
 			{nullptr, TEXT("Smorzamento"), &G.Smoothing, 0, 150, 10, TEXT("ms"), {}, TEXT("Addolcisce gli scatti della levetta; troppo alto dà un ritardo che si sente.")},

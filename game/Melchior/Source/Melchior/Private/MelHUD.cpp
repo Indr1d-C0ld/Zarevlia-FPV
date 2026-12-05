@@ -514,7 +514,7 @@ void AMelHUD::DrawHUD()
 		{
 			const float S3 = FMath::Max(H / 1080.f, 0.6f) * 1.25f, Bw = 760.f * S3, Bx = W * 0.5f - Bw * 0.5f, By = H * 0.535f, Lh = 24.f * S3;
 			const FLinearColor Amber(1.f, 0.8f, 0.35f), Ok(0.45f, 0.95f, 0.5f), No(1.f, 0.4f, 0.3f), Dim(0.7f, 0.73f, 0.78f);
-			static const TCHAR* Modes[] = {TEXT("ACRO"), TEXT("ANGOLO"), TEXT("QUOTA")};
+			static const TCHAR* Modes[] = {TEXT("ACRO"), TEXT("ANGOLO"), TEXT("QUOTA"), TEXT("POSIZIONE")};
 			DrawRect(FLinearColor(0.02f, 0.03f, 0.04f, 0.9f), Bx, By - 10.f, Bw, Lh * 4.f + 22.f);
 			float Y = By;
 			if (Q.bPilotArmed)
@@ -538,7 +538,7 @@ void AMelHUD::DrawHUD()
 			}
 			Y += Lh;
 			DrawText(FString::Printf(TEXT("Pad: %s     Modalità: %s (Y o Tab la cambia)     H: tutti i comandi"), Q.bPadSeen ? TEXT("visto") : TEXT("nessun segnale, muovi una levetta"),
-									 Modes[FMath::Clamp(Q.PilotMode, 0, 2)]), Q.bPadSeen ? Dim : Amber, Bx + 12.f, Y, Font, S3);
+									 Modes[FMath::Clamp(Q.PilotMode, 0, 3)]), Q.bPadSeen ? Dim : Amber, Bx + 12.f, Y, Font, S3);
 		}
 	}
 
@@ -1071,7 +1071,7 @@ void AMelHUD::DrawHelp()
 		{TEXT("Gas e imbardata"), TEXT("W S  /  A D"), TEXT("levetta sinistra")},
 		{TEXT("Beccheggio e rollio"), TEXT("frecce"), TEXT("levetta destra")},
 		{TEXT("Armare (gas in basso, tenere 1 s); da armati disarma"), TEXT("Spazio"), TEXT("grilletto sinistro")},
-		{TEXT("Modalità di volo: ANGOLO, QUOTA, ACRO"), TEXT("Tab"), TEXT("Y")},
+		{TEXT("Modalità di volo: POSIZIONE, QUOTA, ANGOLO, ACRO"), TEXT("Tab"), TEXT("Y")},
 		{TEXT("Raddrizzare il drone capovolto (tenere)"), TEXT("T"), TEXT("X")},
 		{TEXT("Spoletta: arma o mette in sicura (tenere)"), TEXT("F"), TEXT("Back + Start")},
 		{TEXT("Sgancio del carico, con la spoletta armata"), TEXT("R"), TEXT("grilletto destro")},

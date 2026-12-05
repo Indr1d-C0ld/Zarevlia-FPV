@@ -163,9 +163,10 @@ void AMelDronePawn::BeginPlay()
 	Drone = new mfm::Drone(mfm::presets::vespra7(PayloadKg));
 	delete Pad;
 	{
-		// Col pad si parte in ANGOLO (si livella da solo): ACRO resta a due pressioni di Y per chi lo vuole.
+		// Col pad si parte in POSIZIONE: a levette al centro il drone si ferma e resta dov'è, a quella quota. Poi QUOTA
+		// (tiene solo la quota), ANGOLO (si livella, gas a mano) e ACRO per chi lo vuole.
 		mel::input::Profile Profilo = mel::input::defaultGamepadProfile();
-		Profilo.modeCycle = {mel::input::FlightModeSel::Angle, mel::input::FlightModeSel::AltHold, mel::input::FlightModeSel::Acro};
+		Profilo.modeCycle = {mel::input::FlightModeSel::Position, mel::input::FlightModeSel::AltHold, mel::input::FlightModeSel::Angle, mel::input::FlightModeSel::Acro};
 		Pad = new mel::input::Controller(Profilo);
 	}
 	delete Gather;
@@ -802,6 +803,9 @@ void AMelDronePawn::Tick(float DeltaSeconds)
 	}
 	const auto& S = Drone->body().state();
 	SetActorLocationAndRotation(MelCoords::ToUnreal(S.position), MelCoords::ToUnreal(S.orientation));
+	// Telecamera inferiore stabilizzata: guarda dritto in giù qualunque sia l'inclinazione del drone, con la prua in
+	// alto nell'immagine. Fissa al telaio oscillava a ogni correzione e non si capiva più dove andava il drone.
+	if (Gcs.bBellyCam && !bCamHeld) FpvCamera->SetWorldRotation(FRotator(-90.0, GetActorRotation().Yaw, 0.0));
 
 	ElapsedS += DeltaSeconds;
 	if (bLogFps)
@@ -899,7 +903,7 @@ void AMelDronePawn::ReadInput(double Dt)
 	Gcs.bClutch = Pad->clutchEngaged();
 	Gcs.ThrottleStick = static_cast<float>(Cmd.throttleStick);
 	Gcs.ArmHold = static_cast<float>(Pad->armHold());
-	Gcs.PilotMode = Cmd.mode == mel::input::FlightModeSel::Acro ? 0 : Cmd.mode == mel::input::FlightModeSel::Angle ? 1 : 2;
+	Gcs.PilotMode = Cmd.mode == mel::input::FlightModeSel::Acro ? 0 : Cmd.mode == mel::input::FlightModeSel::Angle ? 1 : Cmd.mode == mel::input::FlightModeSel::Position ? 3 : 2;
 	if (Cmd.armed != bWasArmed) UE_LOG(LogTemp, Display, TEXT("Melchior: comandi del pilota: %s"), Cmd.armed ? TEXT("armato") : TEXT("disarmato"));
 }
 
@@ -1184,8 +1188,9 @@ void AMelDronePawn::StepAvionics(const FMelPilot& Pilot, double Dt)
 void AMelDronePawn::SetBellyCam(bool bOn)
 {
 	Gcs.bBellyCam = bOn;
-	// Ventrale: sotto la prua, davanti al carico, asse verso il basso; in alto nell'immagine c'è la prua del drone.
-	const FVector Loc = bOn ? FVector(8.0, 0.0, -3.5) : FVector(11.6, 0.0, 3.9);
+	// Ventrale: sotto la prua, davanti al carico e al livello della sua punta (il carico scende fino a 17 cm sotto il
+	// telaio: più in alto riempiva mezza immagine), asse verso il basso; in alto nell'immagine c'è la prua del drone.
+	const FVector Loc = bOn ? FVector(9.0, 0.0, -17.5) : FVector(11.6, 0.0, 3.9);
 	const FRotator Rot = bOn ? FRotator(-90.0, 0.0, 0.0) : FlightCamRot;
 	if (bCamHeld) { CamRelLoc = Loc; CamRelRot = Rot; }   // video digitale fermo: vale alla prossima immagine
 	else FpvCamera->SetRelativeLocationAndRotation(Loc, Rot);
@@ -1418,7 +1423,7 @@ void AMelDronePawn::ApplySettings()
 	if (Pad && Drone && !Drone->telemetry().armed)
 	{
 		mel::input::Profile P = mel::input::defaultGamepadProfile();
-		P.modeCycle = {mel::input::FlightModeSel::Angle, mel::input::FlightModeSel::AltHold, mel::input::FlightModeSel::Acro};
+		P.modeCycle = {mel::input::FlightModeSel::Position, mel::input::FlightModeSel::AltHold, mel::input::FlightModeSel::Angle, mel::input::FlightModeSel::Acro};
 		P.mode = static_cast<mel::input::StickMode>(FMath::Clamp(S.StickMode, 1, 4));
 		P.deadzone = S.Deadzone / 100.0;
 		P.expo = S.Expo / 100.0;
@@ -1433,6 +1438,8 @@ void AMelDronePawn::ApplySettings()
 			Fc.rates.roll = Fc.rates.pitch = {1.0, 0.0, Re, S.RollPitchMax * Ce, static_cast<double>(S.RollPitchMax)};
 			Fc.rates.yaw = {1.0, 0.0, Re, S.YawMax * Ce, static_cast<double>(S.YawMax)};
 			Fc.angleLimitDeg = S.AngleLimit;
+			Fc.position.maxSpeed = S.PosSpeed;
+			Fc.position.maxTiltDeg = FMath::Min(S.AngleLimit, 35);
 			Fc.throttleExpo = S.ThrottleExpo / 100.0;
 			StickSmoothS = S.Smoothing / 1000.0;
 			static const TCHAR* const PresetName[] = {TEXT("dolce"), TEXT("normale"), TEXT("sportivo"), TEXT("personale")};
